@@ -11,7 +11,7 @@ export default async function NotFound() {
 
   return (
     <main className="flex flex-1 items-center px-5 py-24 md:px-8 md:py-36">
-      <div className="mx-auto w-full max-w-[1200px]">
+      <div className="mx-auto w-full max-w-[1440px]">
         <p className="font-mono text-sm text-gray">404</p>
         <h1 className="mt-6 max-w-3xl text-balance text-4xl font-semibold leading-[1.05] tracking-[-0.035em] text-black md:text-6xl">
           {t.title}

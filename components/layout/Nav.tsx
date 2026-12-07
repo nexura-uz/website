@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowUpRight, ChevronDown, Menu, Send, X } from "lucide-react";
+import { ArrowUpRight, ChevronDown, Menu, Phone, Send, X } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -9,6 +9,7 @@ import { Logo } from "@/components/brand/Logo";
 import type { Dictionary } from "@/content/dictionaries";
 import { locales, type Locale } from "@/lib/i18n";
 import { switchLocale } from "@/lib/routes";
+import { site } from "@/site.config";
 
 type Service = { key: string; title: string; note: string; href: string; price: string | null };
 
@@ -58,13 +59,13 @@ export function Nav({ locale, t, services, links, homeHref, contactHref, telegra
   };
 
   return (
-    <header data-cta="header" className="sticky top-0 z-40 border-b border-gray/15 bg-white">
-      <div className="mx-auto flex h-16 max-w-[1200px] items-center gap-10 px-5 md:h-[72px] md:px-8">
+    <header data-cta="header" className="pointer-events-none sticky top-0 z-40 px-3 pt-3 md:px-4">
+      <div className="pointer-events-auto mx-auto flex h-14 max-w-[1440px] items-center gap-4 rounded-full bg-white/85 pl-5 pr-2 shadow-lg shadow-black/5 ring-1 ring-black/10 backdrop-blur-xl md:h-16 md:pl-7">
         <Link href={homeHref} onClick={close} className="shrink-0 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-4">
           <Logo variant="lockup" className="h-6 w-auto text-primary md:h-7" />
         </Link>
 
-        <nav className="hidden items-center gap-1 lg:flex" aria-label="Main">
+        <nav className="mx-auto hidden items-center gap-0.5 lg:flex" aria-label="Main">
           <div
             ref={servicesRef}
             className="relative"
@@ -76,7 +77,7 @@ export function Nav({ locale, t, services, links, homeHref, contactHref, telegra
               aria-expanded={servicesOpen}
               aria-controls="services-menu"
               onClick={() => setServicesOpen((v) => !v)}
-              className="flex items-center gap-1 rounded-lg px-3 py-2 text-[15px] text-black/80 transition-colors hover:text-black focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+              className="flex items-center gap-1 rounded-full px-3.5 py-2 text-[15px] font-medium text-black/80 transition-colors hover:bg-light-gray hover:text-black focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
             >
               {t.services}
               <ChevronDown
@@ -126,18 +127,25 @@ export function Nav({ locale, t, services, links, homeHref, contactHref, telegra
               key={l.href}
               href={l.href}
               aria-current={pathname === l.href ? "page" : undefined}
-              className="rounded-lg px-3 py-2 text-[15px] text-black/80 transition-colors hover:text-black aria-[current=page]:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+              className="rounded-full px-3.5 py-2 text-[15px] font-medium text-black/80 transition-colors hover:bg-light-gray hover:text-black aria-[current=page]:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
             >
               {l.label}
             </Link>
           ))}
         </nav>
 
-        <div className="ml-auto hidden items-center gap-5 lg:flex">
+        <div className="hidden items-center gap-3 lg:flex">
           <LocaleSwitcher locale={locale} pathname={pathname} label={t.language} />
+          <a
+            href={site.phoneHref}
+            className="hidden items-center gap-2 whitespace-nowrap px-1.5 text-[15px] font-medium text-black transition-colors hover:text-primary xl:inline-flex"
+          >
+            <Phone aria-hidden className="size-4 text-primary" />
+            {site.phone}
+          </a>
           <Link
             href={contactHref}
-            className="inline-flex h-9 items-center rounded-full border border-primary/25 px-4 text-[14px] font-medium text-primary transition-colors hover:border-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+            className="inline-flex h-11 items-center whitespace-nowrap rounded-full bg-primary px-5 text-[15px] font-medium text-white transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 md:h-12"
           >
             {t.cta}
           </Link>
@@ -149,9 +157,9 @@ export function Nav({ locale, t, services, links, homeHref, contactHref, telegra
           aria-expanded={mobileOpen}
           aria-controls="mobile-menu"
           aria-label={mobileOpen ? t.close : t.menu}
-          className="-mr-2 ml-auto grid size-10 place-items-center rounded-xl text-black lg:hidden focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+          className="ml-auto grid size-10 place-items-center rounded-full bg-light-gray text-black lg:hidden focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary md:size-12"
         >
-          {mobileOpen ? <X aria-hidden className="size-6" /> : <Menu aria-hidden className="size-6" />}
+          {mobileOpen ? <X aria-hidden className="size-5" /> : <Menu aria-hidden className="size-5" />}
         </button>
       </div>
 
@@ -163,9 +171,9 @@ export function Nav({ locale, t, services, links, homeHref, contactHref, telegra
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.2, ease }}
-            className="fixed inset-x-0 bottom-0 top-16 overflow-y-auto bg-white lg:hidden"
+            className="pointer-events-auto absolute inset-x-3 top-full mt-2 max-h-[calc(100dvh-6rem)] overflow-y-auto rounded-3xl bg-white shadow-xl shadow-black/10 ring-1 ring-black/10 md:inset-x-4 lg:hidden"
           >
-            <div className="flex min-h-full flex-col px-5 pb-8 pt-6">
+            <div className="flex flex-col px-5 pb-6 pt-6">
               <p className="font-mono text-xs uppercase tracking-[0.14em] text-gray">{t.services}</p>
               <ul className="mt-3 divide-y divide-gray/15 border-y border-gray/15">
                 {services.map((s) => (
@@ -188,7 +196,7 @@ export function Nav({ locale, t, services, links, homeHref, contactHref, telegra
                 ))}
               </ul>
 
-              <div className="mt-auto pt-10">
+              <div className="pt-8">
                 <LocaleSwitcher locale={locale} pathname={pathname} label={t.language} onNavigate={close} />
                 <div className="mt-6 grid gap-3">
                   <Link
@@ -230,7 +238,7 @@ function LocaleSwitcher({
   onNavigate?: () => void;
 }) {
   return (
-    <ul aria-label={label} className="flex items-center gap-0.5 font-mono text-[13px]">
+    <ul aria-label={label} className="flex w-max items-center gap-0.5 rounded-full bg-light-gray p-[3px] text-[12px] font-semibold">
       {locales.map((l) => (
         <li key={l}>
           <Link
@@ -238,7 +246,7 @@ function LocaleSwitcher({
             hrefLang={l}
             onClick={onNavigate}
             aria-current={l === locale ? "true" : undefined}
-            className="rounded-md px-2 py-1 uppercase text-gray transition-colors hover:text-black aria-[current=true]:text-black aria-[current=true]:underline aria-[current=true]:decoration-accent aria-[current=true]:decoration-2 aria-[current=true]:underline-offset-[6px]"
+            className="block rounded-full px-2.5 py-1.5 uppercase text-gray transition-colors hover:text-black aria-[current=true]:bg-white aria-[current=true]:text-black aria-[current=true]:shadow-sm"
           >
             {l}
           </Link>

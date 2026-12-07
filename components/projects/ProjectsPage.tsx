@@ -34,7 +34,7 @@ function ProductShowcase({
 }) {
   return (
     <section className="border-t border-gray/15 px-5 py-24 md:px-8 md:py-32">
-      <div className="mx-auto max-w-[1200px]">
+      <div className="mx-auto max-w-[1440px]">
         <div className="grid gap-14 lg:grid-cols-12 lg:gap-8">
           <div className="lg:col-span-5">
             <p className="font-mono text-xs uppercase tracking-[0.14em] text-gray">{copy.eyebrow}</p>
@@ -106,7 +106,7 @@ export function ProjectsPage({ locale }: { locale: Locale }) {
   return (
     <main className="flex-1">
       <section className="px-5 pb-16 pt-14 md:px-8 md:pb-24 md:pt-28">
-        <div className="mx-auto max-w-[1200px]">
+        <div className="mx-auto max-w-[1440px]">
           <p className="font-mono text-xs uppercase tracking-[0.14em] text-gray">{p.eyebrow}</p>
           <h1 className="mt-5 max-w-4xl text-balance text-[2.5rem] font-semibold leading-[1.03] tracking-[-0.04em] text-black sm:text-6xl lg:text-[4.5rem]">
             {p.title}
@@ -116,7 +116,7 @@ export function ProjectsPage({ locale }: { locale: Locale }) {
       </section>
 
       <section className="px-5 pb-24 md:px-8 md:pb-32">
-        <article className="mx-auto grid max-w-[1200px] gap-12 rounded-[28px] bg-primary p-8 text-white sm:p-10 lg:grid-cols-12 lg:p-14">
+        <article className="mx-auto grid max-w-[1440px] gap-12 rounded-[28px] bg-primary p-8 text-white sm:p-10 lg:grid-cols-12 lg:p-14">
           <div className="lg:col-span-5">
             <p className="font-mono text-xs uppercase tracking-[0.14em] text-accent">{p.featuredEyebrow}</p>
             <h2 className="mt-5 text-balance text-3xl font-semibold leading-[1.08] tracking-[-0.03em] md:text-5xl">{p.featuredTitle}</h2>
@@ -160,7 +160,7 @@ export function ProjectsPage({ locale }: { locale: Locale }) {
       />
 
       <section className="border-t border-gray/15 px-5 py-24 md:px-8 md:py-32">
-        <div className="mx-auto max-w-[1200px]">
+        <div className="mx-auto max-w-[1440px]">
           <h2 className="text-3xl font-semibold tracking-[-0.03em] text-black md:text-4xl">{p.webTitle}</h2>
           <div className="mt-12 space-y-16 md:space-y-24">
             {webShops.map(({ key, src, height }, i) => {

@@ -16,7 +16,7 @@ export function PricingPage({ locale }: { locale: Locale }) {
   return (
     <main className="flex-1">
       <section className="px-5 pb-14 pt-14 md:px-8 md:pb-20 md:pt-28">
-        <div className="mx-auto max-w-[1200px]">
+        <div className="mx-auto max-w-[1440px]">
           <p className="font-mono text-xs uppercase tracking-[0.14em] text-gray">{p.eyebrow}</p>
           <h1 className="mt-5 text-balance text-[2.5rem] font-semibold leading-[1.03] tracking-[-0.04em] text-black sm:text-6xl lg:text-[4.5rem]">
             {p.title}
@@ -26,7 +26,7 @@ export function PricingPage({ locale }: { locale: Locale }) {
       </section>
 
       <section className="px-5 pb-24 md:px-8 md:pb-36">
-        <div className="mx-auto max-w-[1200px]">
+        <div className="mx-auto max-w-[1440px]">
           <div className="hidden grid-cols-12 gap-6 border-b border-gray/25 pb-4 font-mono text-xs uppercase tracking-[0.14em] text-gray md:grid">
             <span className="col-span-4">{p.columns.service}</span>
             <span className="col-span-5">{p.columns.includes}</span>
@@ -77,7 +77,7 @@ export function PricingPage({ locale }: { locale: Locale }) {
       </section>
 
       <section className="bg-light-gray px-5 py-24 md:px-8 md:py-36">
-        <div className="mx-auto max-w-[1200px]">
+        <div className="mx-auto max-w-[1440px]">
           <h2 className="text-3xl font-semibold tracking-[-0.03em] text-black md:text-4xl">{p.factorsTitle}</h2>
           <ol className="mt-14 grid gap-x-12 gap-y-12 md:grid-cols-2 lg:grid-cols-3">
             {p.factors.map((f, i) => (
@@ -92,7 +92,7 @@ export function PricingPage({ locale }: { locale: Locale }) {
       </section>
 
       <section className="px-5 py-24 md:px-8 md:py-36">
-        <div className="mx-auto grid max-w-[1200px] gap-14 md:grid-cols-2 md:gap-16">
+        <div className="mx-auto grid max-w-[1440px] gap-14 md:grid-cols-2 md:gap-16">
           {[
             [p.paymentTitle, p.paymentText],
             [p.supportTitle, p.supportText],

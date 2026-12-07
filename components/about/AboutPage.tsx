@@ -13,7 +13,7 @@ export function AboutPage({ locale }: { locale: Locale }) {
   return (
     <main className="flex-1">
       <section className="px-5 pb-16 pt-14 md:px-8 md:pb-24 md:pt-28">
-        <div className="mx-auto max-w-[1200px]">
+        <div className="mx-auto max-w-[1440px]">
           <p className="font-mono text-xs uppercase tracking-[0.14em] text-gray">{a.eyebrow}</p>
           <h1 className="mt-5 max-w-4xl text-balance text-[2.5rem] font-semibold leading-[1.03] tracking-[-0.04em] text-black sm:text-6xl lg:text-[4.5rem]">
             {a.title}
@@ -23,7 +23,7 @@ export function AboutPage({ locale }: { locale: Locale }) {
       </section>
 
       <section className="border-y border-gray/15 px-5 md:px-8">
-        <dl className="mx-auto grid max-w-[1200px] grid-cols-2 lg:grid-cols-4">
+        <dl className="mx-auto grid max-w-[1440px] grid-cols-2 lg:grid-cols-4">
           {a.facts.map((f, i) => (
             <div
               key={f.label}
@@ -38,7 +38,7 @@ export function AboutPage({ locale }: { locale: Locale }) {
       </section>
 
       <section className="bg-light-gray px-5 py-24 md:px-8 md:py-36">
-        <div className="mx-auto max-w-[1200px]">
+        <div className="mx-auto max-w-[1440px]">
           <div className="grid gap-6 lg:grid-cols-12 lg:items-end">
             <h2 className="text-3xl font-semibold tracking-[-0.03em] text-black md:text-4xl lg:col-span-6">{a.teamTitle}</h2>
             <p className="max-w-md text-[17px] text-gray lg:col-span-5 lg:col-start-8">{a.teamSub}</p>
@@ -65,7 +65,7 @@ export function AboutPage({ locale }: { locale: Locale }) {
       </section>
 
       <section className="px-5 py-24 md:px-8 md:py-36">
-        <div className="mx-auto max-w-[1200px]">
+        <div className="mx-auto max-w-[1440px]">
           <h2 className="text-3xl font-semibold tracking-[-0.03em] text-black md:text-4xl">{a.principlesTitle}</h2>
           <ol className="mt-14 grid gap-x-12 gap-y-12 md:grid-cols-2 lg:grid-cols-3">
             {a.principles.map((p, i) => (
@@ -80,7 +80,7 @@ export function AboutPage({ locale }: { locale: Locale }) {
       </section>
 
       <section className="px-5 pb-24 md:px-8 md:pb-36">
-        <div className="mx-auto grid max-w-[1200px] items-center gap-12 rounded-[28px] bg-light-gray p-6 sm:p-10 lg:grid-cols-12 lg:p-14">
+        <div className="mx-auto grid max-w-[1440px] items-center gap-12 rounded-[28px] bg-light-gray p-6 sm:p-10 lg:grid-cols-12 lg:p-14">
           <div className="lg:col-span-5">
             <p className="font-mono text-xs uppercase tracking-[0.14em] text-gray">{a.productEyebrow}</p>
             <h2 className="mt-4 text-3xl font-semibold tracking-[-0.03em] text-black md:text-4xl">EasySale</h2>

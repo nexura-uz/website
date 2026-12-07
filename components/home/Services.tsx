@@ -11,7 +11,7 @@ export function Services({ locale }: { locale: Locale }) {
 
   return (
     <section className="px-5 py-24 md:px-8 md:py-40">
-      <div className="mx-auto max-w-[1200px]">
+      <div className="mx-auto max-w-[1440px]">
         <div className="grid gap-6 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-7">
             <p className="font-mono text-xs uppercase tracking-[0.14em] text-gray">{s.eyebrow}</p>

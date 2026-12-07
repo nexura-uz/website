@@ -20,7 +20,7 @@ export function Faq({ locale }: { locale: Locale }) {
 
   return (
     <section data-cta="faq" className="border-t border-gray/15 px-5 py-24 md:px-8 md:py-40">
-      <div className="mx-auto grid max-w-[1200px] gap-12 lg:grid-cols-12">
+      <div className="mx-auto grid max-w-[1440px] gap-12 lg:grid-cols-12">
         <div className="lg:col-span-4">
           <div className="lg:sticky lg:top-28">
             <p className="font-mono text-xs uppercase tracking-[0.14em] text-gray">{f.eyebrow}</p>

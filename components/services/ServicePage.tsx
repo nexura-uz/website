@@ -38,7 +38,7 @@ export function ServicePage({ locale, service }: { locale: Locale; service: Serv
       />
 
       <section data-cta="service_hero" className="px-5 pb-20 pt-14 md:px-8 md:pb-28 md:pt-28">
-        <div className="mx-auto grid max-w-[1200px] gap-12 lg:grid-cols-12 lg:items-end">
+        <div className="mx-auto grid max-w-[1440px] gap-12 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-8">
             <p className="font-mono text-xs uppercase tracking-[0.14em] text-gray">{c.eyebrow}</p>
             <h1 className="mt-5 text-balance text-[2.5rem] font-semibold leading-[1.03] tracking-[-0.04em] text-black sm:text-6xl lg:text-[4.25rem]">
@@ -81,7 +81,7 @@ export function ServicePage({ locale, service }: { locale: Locale; service: Serv
       </section>
 
       <section className="border-t border-gray/15 px-5 py-24 md:px-8 md:py-32">
-        <div className="mx-auto max-w-[1200px]">
+        <div className="mx-auto max-w-[1440px]">
           <h2 className="text-3xl font-semibold tracking-[-0.03em] text-black md:text-4xl">{c.forWho}</h2>
           <ol className="mt-12 grid gap-x-12 gap-y-10 md:grid-cols-3">
             {s.examples.map((e, i) => (
@@ -96,7 +96,7 @@ export function ServicePage({ locale, service }: { locale: Locale; service: Serv
       </section>
 
       <section className="bg-light-gray px-5 py-24 md:px-8 md:py-32">
-        <div className="mx-auto grid max-w-[1200px] gap-12 lg:grid-cols-12">
+        <div className="mx-auto grid max-w-[1440px] gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">
             <h2 className="text-3xl font-semibold tracking-[-0.03em] text-black md:text-4xl">{c.includes}</h2>
             {note && <p className="mt-6 max-w-xs text-pretty text-[15px] leading-relaxed text-gray">{note}</p>}
@@ -113,7 +113,7 @@ export function ServicePage({ locale, service }: { locale: Locale; service: Serv
       </section>
 
       <section className="px-5 py-24 md:px-8 md:py-32">
-        <div className="mx-auto max-w-[1200px]">
+        <div className="mx-auto max-w-[1440px]">
           <h2 className="text-3xl font-semibold tracking-[-0.03em] text-black md:text-4xl">{c.cases}</h2>
           <ul className="mt-12 border-t border-gray/20">
             {s.cases.map((key) => {
@@ -145,7 +145,7 @@ export function ServicePage({ locale, service }: { locale: Locale; service: Serv
       </section>
 
       <section className="px-5 pb-24 md:px-8 md:pb-32">
-        <div className="mx-auto grid max-w-[1200px] gap-8 rounded-[28px] bg-light-gray p-8 md:grid-cols-12 md:p-12">
+        <div className="mx-auto grid max-w-[1440px] gap-8 rounded-[28px] bg-light-gray p-8 md:grid-cols-12 md:p-12">
           <div className="md:col-span-5">
             <h2 className="text-sm text-gray">{c.priceTitle}</h2>
             {price ? (
@@ -167,7 +167,7 @@ export function ServicePage({ locale, service }: { locale: Locale; service: Serv
       </section>
 
       <section className="border-t border-gray/15 px-5 py-24 md:px-8 md:py-32">
-        <div className="mx-auto max-w-[1200px]">
+        <div className="mx-auto max-w-[1440px]">
           <h2 className="text-3xl font-semibold tracking-[-0.03em] text-black md:text-4xl">{c.processTitle}</h2>
           <ol className="mt-12 grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-4">
             {c.steps.map((step, i) => (
@@ -182,7 +182,7 @@ export function ServicePage({ locale, service }: { locale: Locale; service: Serv
       </section>
 
       <section className="border-t border-gray/15 px-5 py-24 md:px-8 md:py-32">
-        <div className="mx-auto grid max-w-[1200px] gap-12 lg:grid-cols-12">
+        <div className="mx-auto grid max-w-[1440px] gap-12 lg:grid-cols-12">
           <h2 className="text-3xl font-semibold tracking-[-0.03em] text-black md:text-4xl lg:col-span-4">{c.faqTitle}</h2>
           <div className="lg:col-span-8">
             <FaqList items={s.faq.map((f) => ({ q: f.q, a: f.a.replace("{price}", price ?? "") }))} />

@@ -30,7 +30,7 @@ export async function Footer({ locale }: { locale: Locale }) {
 
   return (
     <footer data-cta="footer" className="mt-auto bg-light-gray px-5 md:px-8">
-      <div className="mx-auto max-w-[1200px] pb-10 pt-16 md:pt-24">
+      <div className="mx-auto max-w-[1440px] pb-10 pt-16 md:pt-24">
         <div className="grid grid-cols-2 gap-x-6 gap-y-12 md:grid-cols-12 md:gap-8">
           <div className="col-span-2 md:col-span-4">
             <Link href={href(locale, "home")!} aria-label="Nexura" className="inline-block rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-4 focus-visible:ring-offset-light-gray">
