@@ -650,7 +650,7 @@ export const en: Dictionary = {
       stackTitle: "Stack",
       appLabel: "Web app",
       botLabel: "Telegram bot",
-      shotAlt: "Ustaxona: the orders list on desktop and on a phone",
+      shotAlt: "Ustaxona: the website for workshop owners and the app's orders list on a phone",
     },
   },
   thanks: {

@@ -154,7 +154,7 @@ export function ProjectsPage({ locale }: { locale: Locale }) {
           { label: p.ustaxona.appLabel, href: "https://app.ustaxona.uz" },
           { label: p.ustaxona.botLabel, href: "https://t.me/ustaxonauz_bot" },
         ]}
-        desk={{ src: `${ustaxonaShots}/desk-orders.jpg`, width: 2880, height: 1800, bar: "app.ustaxona.uz" }}
+        desk={{ src: `${ustaxonaShots}/site.jpg`, width: 2880, height: 1800, bar: "ustaxona.uz" }}
         phone={{ src: `${ustaxonaShots}/phone-orders.jpg`, width: 1170, height: 2532 }}
         stack={["Python", "FastAPI", "PostgreSQL", "aiogram 3", "React", "TypeScript", "TanStack", "Next.js"]}
       />

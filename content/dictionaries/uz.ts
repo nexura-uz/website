@@ -685,7 +685,7 @@ export const uz = {
       stackTitle: "Texnologiyalar",
       appLabel: "Ilova",
       botLabel: "Telegram bot",
-      shotAlt: "Ustaxona: buyurtmalar roʻyxati, kompyuterda va telefonda",
+      shotAlt: "Ustaxona: ustaxona egalari uchun sayt va telefondagi ilovada buyurtmalar roʻyxati",
     },
   },
   thanks: {

@@ -688,7 +688,7 @@ export const ru: Dictionary = {
       stackTitle: "Технологии",
       appLabel: "Приложение",
       botLabel: "Telegram-бот",
-      shotAlt: "Ustaxona: список заказов на компьютере и на телефоне",
+      shotAlt: "Ustaxona: сайт для владельцев мастерских и список заказов в приложении на телефоне",
     },
   },
   thanks: {
