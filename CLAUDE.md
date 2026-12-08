@@ -66,7 +66,7 @@ Client logos (Midea Kitchen, Goodwell, TechVision): **founder confirmed they can
 - **Goodwell:** say only "Goodwell, a retail chain, is our client. We built and support several custom projects for them; ask them about us." Never say or show what the system does (warehouse/ERP integration, QR, cashback, roles, credit terms), numbers, screenshots or price.
 - **EasySale, never claim:** shifts, salaries, a combined report across stores, native mobile app, API, Excel import, fiscal receipts, Click/Payme. It runs in the browser (installable on the phone), with barcode scanner and 80 mm receipt printer.
 - **Ustaxona:** no Telegram Mini App (removed 2026-11-07); customers get Telegram messages. Catalog: 14 categories, ~930 brands, ~5400 models, ~5100 part types. Team up to 3 people.
-- Product sources: `../../easysale/CLAUDE.md`, `../../ustaxona-uz/CLAUDE.md`, `../nexura-smm/CLAUDE.md` §3, §8, §9.
+- Product sources: `../../paid_projects/easysale/CLAUDE.md`, `../../paid_projects/ustaxona-uz/CLAUDE.md`, `../nexura-smm/CLAUDE.md` §3, §8, §9.
 
 ### Pricing (draft; final numbers come from the planning project after a competitor price check)
 Local (UZ/RU pages show "…dan boshlab" / "от …"):
