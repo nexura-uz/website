@@ -2,7 +2,7 @@ export const uz = {
   meta: {
     homeTitle: "Biznesni avtomatlashtirish, sayt va Telegram bot yaratish | Nexura",
     homeDescription:
-      "Daftar, Excel va Telegram guruhlar oʻrniga bitta tizim. Telegram bot, sayt, internet doʻkon va ombor, filial, savdoni boshqaradigan biznes tizimlar.",
+      "Daftar va Excel oʻrniga bitta oddiy tizim. Telegram bot, sayt, internet doʻkon va biznes tizim qilamiz. Telegram’da yozing, 15 daqiqada javob beramiz.",
   },
   nav: {
     services: "Xizmatlar",
@@ -21,40 +21,40 @@ export const uz = {
       title: "Telegram bot",
       note: "Buyurtma, yozuv, katalog",
       problem: "Buyurtmalar Telegram guruhda yoʻqolib ketyaptimi?",
-      line: "Bot buyurtma va yozuvlarni qabul qiladi, katalogni koʻrsatadi va hammasini jadvalga yozadi. Kerak boʻlsa, AI mijozlar savollariga katalogingiz asosida javob beradi.",
+      line: "Bot buyurtma oladi, katalogni koʻrsatadi va hammasini jadvalga yozadi. Xohlasangiz, mijozlar savoliga oʻzi javob beradi.",
     },
     website: {
       title: "Biznes sayt",
       note: "Kompaniya va xizmatlar sayti",
       problem: "Mijozlar sizni Google’da topa olmayaptimi?",
-      line: "Xizmatlaringizni aniq tushuntiradigan, tez ochiladigan va ariza yigʻadigan sayt.",
+      line: "Tez ochiladigan sayt. Nima qilishingizni oddiy soʻz bilan aytadi va mijozdan ariza oladi.",
     },
     ecommerce: {
       title: "Internet doʻkon",
-      note: "Toʻlov, yetkazib berish, admin panel",
-      problem: "Instagram’da direktdan sotish qiyinlashdimi?",
-      line: "Katalog, savatcha, toʻlov va yetkazib berish. Buyurtmalar admin panelga tushadi.",
+      note: "Toʻlov, yetkazib berish, boshqaruv paneli",
+      problem: "Instagram direktda sotish qiyin boʻlib qoldimi?",
+      line: "Katalog, savatcha, toʻlov va yetkazib berish. Har bir buyurtmani bitta joyda koʻrasiz.",
     },
     apps: {
       title: "Mobil va desktop ilovalar",
       note: "iOS, Android, Windows, macOS",
       problem: "Xodimlar yoki mijozlar uchun oʻz ilovangiz kerakmi?",
-      line: "Telefon, planshet va kompyuter uchun ilovalar. Tizimingiz bilan bitta bazada ishlaydi.",
+      line: "Telefon va kompyuter uchun ilova. Tizimingizdagi ma’lumotlar bilan ishlaydi.",
     },
     businessSystem: {
       title: "Biznes tizim va integratsiya",
       note: "Ombor, filiallar, savdo, 1C",
-      problem: "Ombor va filiallar hali ham Excel’da yuritiladimi?",
-      line: "Savdo, ombor va filiallarni bitta tizimda koʻrasiz. Mavjud dasturlaringiz (1C, ombor tizimi) bilan bogʻlaymiz, takroriy ishlarni esa AI bajaradi: hujjatlarni oʻqish, yozishmalarni saralash.",
+      problem: "Ombor va filiallar hali ham Excel’dami?",
+      line: "Savdo, ombor va filiallar bitta tizimda. 1C kabi dasturlaringizga ulaymiz. Zerikarli ishlarni tizim oʻzi qiladi.",
     },
   },
   hero: {
     title: "Biznesingizni avtomatlashtiramiz",
-    sub: "Daftar, Excel va Telegram guruhlar oʻrniga — bitta qulay tizim. Telegram botdan tortib filiallar va omborni boshqaradigan toʻliq tizimgacha.",
-    primary: "Loyihani muhokama qilish",
+    sub: "Daftar, Excel va Telegram guruh oʻrniga bitta qulay tizim. Kichik botdan katta tizimgacha qilamiz. Yozing, 15 daqiqada javob beramiz.",
+    primary: "Narx va muddatni bilish",
     telegram: "yoki Telegram’da yozing",
     platforms: "Web · iOS · Android · Windows · macOS",
-    trust: "Midea Kitchen, Goodwell va 10+ doʻkon bizning dasturlarimiz bilan ishlaydi.",
+    trust: "Midea Kitchen, Goodwell va 10+ doʻkon bizning dasturlarimizda ishlaydi.",
     telegramText: "Salom! Nexura saytidan yozyapman. Loyiham boʻyicha maslahat olmoqchiman.",
   },
   sheet: {
@@ -73,16 +73,16 @@ export const uz = {
   clients: { label: "Mijozlarimiz", stores: "10+ doʻkon EasySale’da" },
   servicesSection: {
     eyebrow: "Xizmatlar",
-    title: "Kichik botdan butun kompaniya tizimigacha",
-    sub: "Har bir loyiha aniq narx, muddat va bosqichlar bilan boshlanadi. Ishga tushirgandan keyin ham qoʻllab-quvvatlaymiz.",
+    title: "Kichik botdan katta tizimgacha",
+    sub: "Avval narx va muddatni aytamiz. Keyin qadamma-qadam qilamiz. Ishga tushgandan keyin ham yordam beramiz. Keraklisini tanlang va oching.",
     more: "Batafsil",
   },
   contact: {
     metaTitle: "Loyihani muhokama qilish | Nexura",
-    metaDescription: "Loyihangiz haqida yozing: 09:00–20:00 oraligʻida 15 daqiqa ichida bogʻlanamiz. Telegram bot, sayt, internet doʻkon, ilova va biznes tizimlar.",
-    title: "Loyihangizni muhokama qilamiz",
-    sub: "4 ta qisqa savol. Javoblaringiz asosida taxminiy narx va muddatni aytamiz.",
-    response: "09:00–20:00 oraligʻida 15 daqiqa ichida javob beramiz.",
+    metaDescription: "4 ta oddiy savolga javob bering. 09:00–20:00 da 15 daqiqa ichida sizga yozamiz.",
+    title: "Loyihangiz haqida yozing",
+    sub: "4 ta oddiy savol, 1 daqiqa vaqt. Keyin biz sizga yozamiz va narx hamda muddatni aytamiz.",
+    response: "09:00–20:00 da 15 daqiqa ichida javob beramiz.",
     or: "Yoki toʻgʻridan-toʻgʻri:",
     telegram: "Telegram’da yozish",
     phone: "Qoʻngʻiroq qilish",
@@ -117,28 +117,28 @@ export const uz = {
       },
       optional: "ixtiyoriy",
       contactHint: "Telefon yoki Telegram: kamida bittasini yozing.",
-      consent: "Ma’lumotlarim bogʻlanish maqsadida ishlatilishiga roziman.",
+      consent: "Menga yozishingiz yoki qoʻngʻiroq qilishingiz uchun ma’lumotlarimni ishlatishga roziman.",
       back: "Orqaga",
       submit: "Yuborish",
       sending: "Yuborilmoqda…",
       errors: {
         name: "Ismingizni yozing",
         contact: "Telefon yoki Telegram username yozing",
-        phone: "Raqam 9 ta raqamdan iborat boʻlsin: 90 123 45 67",
-        telegram: "Username notoʻgʻri: @username",
+        phone: "Raqamni shunday yozing: 90 123 45 67",
+        telegram: "Username’ni shunday yozing: @username",
         email: "Email manzilni tekshiring",
-        consent: "Davom etish uchun roziligingiz kerak",
+        consent: "Davom etish uchun belgini qoʻying",
         server: "Yuborib boʻlmadi. Qayta urinib koʻring yoki Telegram’da yozing.",
       },
       success: {
-        title: "Rahmat! Arizangiz qabul qilindi.",
-        text: "09:00–20:00 oraligʻida 15 daqiqa ichida bogʻlanamiz.",
-        telegram: "Tezroq — Telegram’da yozing",
+        title: "Rahmat! Arizangiz bizga keldi.",
+        text: "Endi kuting: 09:00–20:00 da 15 daqiqa ichida sizga yozamiz yoki qoʻngʻiroq qilamiz. Telefoningiz yoningizda boʻlsin.",
+        telegram: "Tezroq kerakmi? Telegram’da yozing",
       },
     },
   },
   footer: {
-    tagline: "Daftar, Excel va Telegram guruhlar oʻrniga — bitta tizim. Telegram botdan butun kompaniya tizimigacha.",
+    tagline: "Daftar va Excel oʻrniga bitta tizim. Savolingiz boʻlsa, Telegram’da yozing.",
     services: "Xizmatlar",
     company: "Kompaniya",
     contact: "Aloqa",
@@ -148,56 +148,56 @@ export const uz = {
   },
   privacy: {
     metaTitle: "Maxfiylik siyosati | Nexura",
-    metaDescription: "Nexura saytida qanday ma’lumotlar yigʻiladi, nima uchun ishlatiladi va qayerda saqlanadi.",
+    metaDescription: "Saytda qanday ma’lumot olamiz, nima uchun va qayerda saqlaymiz.",
     title: "Maxfiylik siyosati",
     updated: "Oxirgi yangilanish: 2026-yil 26-oktabr",
-    intro: "Bu sahifa nexura.uz saytida qanday ma’lumotlar yigʻilishi, ular nima uchun ishlatilishi va qayerda saqlanishini tushuntiradi.",
+    intro: "Bu sahifada sizdan qanday ma’lumot olishimiz, uni nima uchun ishlatishimiz va qayerda saqlashimiz yozilgan.",
     sections: [
       {
-        title: "Qanday ma’lumotlarni yigʻamiz",
-        body: ["Ariza formasini toʻldirganingizda:"],
+        title: "Nimani olamiz",
+        body: ["Formani toʻldirsangiz:"],
         list: [
-          "ismingiz, telefon raqamingiz, Telegram username yoki email manzilingiz;",
-          "kompaniya nomi va loyiha haqidagi izohingiz (agar yozsangiz);",
-          "tanlagan xizmat, taxminiy byudjet va muddat.",
+          "ismingiz, telefoningiz, Telegram yoki email;",
+          "kompaniyangiz nomi va loyiha haqida yozganingiz (yozsangiz);",
+          "tanlagan xizmatingiz, byudjet va muddat.",
         ],
-        after: "Avtomatik ravishda: saytga qaysi havola yoki reklama orqali kelganingiz (UTM belgilari, oldingi sahifa manzili, birinchi tashrif sanasi). Bu ma’lumot brauzeringiz xotirasida saqlanadi va faqat ariza bilan birga yuboriladi.",
+        after: "Yana bitta narsa: saytga qaysi havola yoki reklamadan kelganingiz va birinchi kelgan kuningiz. Bu brauzeringizda turadi. Bizga faqat ariza bilan birga keladi.",
       },
       {
-        title: "Nima uchun foydalanamiz",
+        title: "Nima uchun kerak",
         body: [
-          "Faqat siz bilan bogʻlanish, loyihangizni muhokama qilish va taklif tayyorlash uchun. Reklama xabarlari yubormaymiz, ma’lumotlaringizni sotmaymiz va uchinchi shaxslarga bermaymiz.",
+          "Faqat sizga yozish, loyihangiz haqida gaplashish va narx aytish uchun. Reklama yubormaymiz. Ma’lumotingizni sotmaymiz va hech kimga bermaymiz.",
         ],
       },
       {
         title: "Qayerda saqlanadi",
         body: [
-          "Ariza Telegram bot orqali jamoamizning yopiq Telegram guruhiga yuboriladi. Sayt serverlarida arizalar saqlanmaydi. Sayt xostingi (Vercel) texnik jurnallarni (IP manzil, brauzer turi) qisqa muddat saqlashi mumkin.",
+          "Arizangizni bot jamoamizning yopiq Telegram guruhiga yuboradi. Sayt arizani saqlamaydi. Sayt turgan xizmat (Vercel) IP manzil va brauzer turini qisqa vaqt saqlashi mumkin.",
         ],
       },
       {
         title: "Qancha vaqt saqlanadi",
         body: [
-          "Loyiha boʻyicha muloqot davomida va undan keyin 12 oygacha. Istalgan vaqtda oʻchirishni soʻrashingiz mumkin.",
+          "Loyiha haqida gaplashayotganimizda va undan keyin 12 oygacha. Oʻchirishni xohlasangiz, Telegram’da yozing.",
         ],
       },
       {
         title: "Cookie va brauzer xotirasi",
         body: [
-          "Saytni yaxshilash uchun Google Analytics’dan foydalanamiz: qaysi sahifalar ochilgani, qaysi tugmalar bosilgani va qayerdan kelganingiz. Analitika cookie’lari faqat siz rozilik bersangiz yoqiladi; rad etsangiz, Google faqat cookie’siz umumiy statistikani oladi. Analitikaga ism, telefon yoki boshqa shaxsiy ma’lumotlar yuborilmaydi. Brauzeringiz xotirasida, shuningdek, qaysi havola orqali kelganingiz va cookie boʻyicha tanlovingiz saqlanadi. Reklama vositalari ishlatilmaydi.",
+          "Saytni yaxshilash uchun Google Analytics ishlatamiz. U qaysi sahifa ochilgani, qaysi tugma bosilgani va qayerdan kelganingizni koʻradi. Cookie faqat siz «Roziman» desangiz yoqiladi. Rad etsangiz, Google faqat umumiy sonlarni oladi. Ismingiz va telefoningiz Google’ga bormaydi. Brauzeringizda qayerdan kelganingiz va cookie tanlovingiz turadi. Reklama dasturlarini ishlatmaymiz.",
         ],
       },
       {
-        title: "Sizning huquqlaringiz",
+        title: "Sizning haqqingiz",
         body: [
-          "Biz saqlagan ma’lumotlaringizni koʻrish, tuzatish yoki butunlay oʻchirishni soʻrashingiz mumkin. Buning uchun Telegram yoki telefon orqali murojaat qiling.",
+          "Ma’lumotingizni koʻrishni, tuzatishni yoki oʻchirishni soʻrashingiz mumkin. Telegram’da yozing yoki qoʻngʻiroq qiling.",
         ],
       },
     ],
     contactTitle: "Bogʻlanish",
   },
   cookie: {
-    text: "Saytni yaxshilash uchun Google Analytics cookie’laridan foydalanamiz. Shaxsiy ma’lumotlar yigʻilmaydi.",
+    text: "Saytni yaxshilash uchun cookie ishlatamiz. Ismingiz va telefoningizni olmaymiz. Rozimisiz?",
     link: "Batafsil",
     ok: "Roziman",
     decline: "Rad etish",
@@ -210,96 +210,96 @@ export const uz = {
     items: [
       {
         q: "Telegram bot, sayt yoki mobil ilova yaratish narxi qancha?",
-        a: "Boshlangʻich narxlar: {prices}. Aniq narx funksiyalar soni va integratsiyalarga bogʻliq. Birinchi bepul suhbatdan keyin narx va muddat yozilgan taklif yuboramiz.",
+        a: "Eng kam narxlar: {prices}. Aniq narx nima qilish kerakligiga bogʻliq. Formani toʻldiring yoki Telegram’da yozing. Bepul gaplashamiz, keyin narx va muddatni yozib yuboramiz.",
       },
       {
         q: "Loyiha qancha vaqtda tayyor boʻladi?",
-        a: "Oddiy Telegram bot odatda 1–2 haftada, biznes sayt 2–4 haftada tayyor boʻladi. Internet doʻkon, ilova va biznes tizimlarni bosqichma-bosqich topshiramiz: birinchi ishlaydigan qismini bir necha haftada koʻrasiz.",
+        a: "Oddiy bot 1–2 haftada tayyor. Sayt 2–4 haftada. Katta loyihani boʻlib-boʻlib beramiz. Birinchi ishlaydigan qismini bir necha haftada koʻrasiz.",
       },
       {
         q: "Mavjud dasturimiz (1C, ombor tizimi) bilan bogʻlay olasizlarmi?",
-        a: "Ha. Bu bizning asosiy ishlarimizdan biri. Avval mavjud dasturingizni koʻrib chiqamiz, keyin integratsiya rejasini taklif qilamiz.",
+        a: "Ha, bu bizning asosiy ishimiz. Avval dasturingizni koʻramiz. Keyin qanday ulashni aytamiz. Qaysi dastur ishlatishingizni Telegram’da yozing.",
       },
       {
         q: "Loyihada AI ishlatsa boʻladimi?",
-        a: "Ha, foydasi bor joyda. Masalan, Telegram bot mijozlar savollariga katalogingiz asosida javob beradi, tizim esa hujjatlarni oʻqiydi va yozishmalarni saralaydi. AI’ni alohida xizmat emas, mavjud tizimingizning bir qismi sifatida qoʻshamiz.",
+        a: "Ha, foydasi boʻlsa. Masalan, bot mijozga katalogdan javob beradi. Yoki tizim hujjatlarni oʻzi oʻqiydi va xabarlarni saralaydi. AI alohida xizmat emas, tizimingizning bir qismi boʻladi.",
       },
       {
         q: "Ishga tushirgandan keyin qoʻllab-quvvatlaysizlarmi?",
-        a: "Ha. Ishga tushirgandan keyin xatolarni tuzatamiz, yangi funksiyalar qoʻshamiz va tizim barqaror ishlashini kuzatamiz.",
+        a: "Ha. Xato boʻlsa tuzatamiz. Yangi narsa kerak boʻlsa qoʻshamiz. Tizim toʻxtamasligini kuzatib turamiz.",
       },
       {
         q: "Kod va ma’lumotlar kimga tegishli boʻladi?",
-        a: "Sizga. Loyiha toʻliq toʻlangandan soʻng manba kodi, ma’lumotlar bazasi va barcha kirish huquqlari sizga topshiriladi.",
+        a: "Sizga. Toʻliq toʻlaganingizdan keyin kod, ma’lumotlar va barcha parollarni sizga beramiz.",
       },
       {
         q: "Toshkentda emasman. Qanday ishlaymiz?",
-        a: "Butun Oʻzbekiston va xorijdagi mijozlar bilan masofadan ishlaymiz: Telegram, qoʻngʻiroq va video-uchrashuvlar orqali. Har bosqich natijasini oʻzingiz sinab koʻrasiz.",
+        a: "Masofadan ishlaymiz. Telegram, qoʻngʻiroq va video orqali gaplashamiz. Har bir qismni oʻzingiz sinab koʻrasiz. Qayerda boʻlsangiz ham Telegram’da yozing.",
       },
       {
         q: "Toʻlov qanday boʻladi?",
-        a: "Bosqichma-bosqich: ish boshlanishidan oldin birinchi bosqich uchun, keyin har bir bosqich topshirilganda. Hammasini oldindan toʻlashingiz shart emas.",
+        a: "Boʻlib-boʻlib toʻlaysiz. Avval birinchi qism uchun. Keyin har bir qism tayyor boʻlganda. Hammasini oldindan toʻlamaysiz.",
       },
     ],
   },
   about: {
-    metaTitle: "Biz haqimizda: senior dasturchilar jamoasi | Nexura",
-    metaDescription: "Nexura — 5 dasturchidan iborat jamoa, ulardan 3 nafari senior. 20+ loyiha, oʻz mahsulotimiz EasySale 10+ doʻkonda ishlaydi.",
+    metaTitle: "Biz haqimizda: tajribali dasturchilar jamoasi | Nexura",
+    metaDescription: "Biz 5 dasturchimiz. 3 tasi 5 yildan koʻp ishlagan. 20+ loyiha qildik. Loyihangiz haqida Telegram’da yozing.",
     eyebrow: "Biz haqimizda",
     title: "Kichik jamoa. Katta tajriba.",
-    sub: "Biz — 5 dasturchidan iborat jamoamiz, ulardan 3 nafari 5 yildan ortiq tajribaga ega senior dasturchilar. Loyihangizni menejer bilan emas, kodni yozadigan odamlar bilan muhokama qilasiz.",
+    sub: "Biz 5 dasturchimiz. 3 tasi 5 yildan koʻp shu ishni qiladi. Siz menejer bilan emas, dasturni yozadigan odam bilan gaplashasiz.",
     facts: [
       { n: "5", label: "dasturchi" },
-      { n: "3", label: "senior dasturchi, har biri 5+ yil tajriba" },
-      { n: "20+", label: "tugallangan loyiha" },
+      { n: "3", label: "tajribali dasturchi, har biri 5+ yil" },
+      { n: "20+", label: "tayyor loyiha" },
       { n: "10+", label: "doʻkon EasySale’da ishlaydi" },
     ],
     teamTitle: "Jamoa va texnologiyalar",
-    teamSub: "Har bir yoʻnalishda shu ish bilan yillar davomida shugʻullangan mutaxassis.",
+    teamSub: "Har bir ishni uni koʻp yil qilgan odam qiladi.",
     team: [
-      { area: "Backend va tizimlar", tools: "Python, Java", note: "API, integratsiyalar, ma’lumotlar bazalari" },
-      { area: "Frontend", tools: "Next.js, React, Vue", note: "Saytlar, admin panellar, internet doʻkonlar" },
+      { area: "Backend va tizimlar", tools: "Python, Java", note: "Tizimning ichki qismi, dasturlarni ulash" },
+      { area: "Frontend", tools: "Next.js, React, Vue", note: "Saytlar, boshqaruv panellari, internet doʻkonlar" },
       { area: "Mobil", tools: "React Native", note: "iOS va Android ilovalar" },
       { area: "Desktop", tools: "Electron", note: "Windows va macOS ilovalar" },
     ],
     principlesTitle: "Qanday ishlaymiz",
     principles: [
-      { title: "Toʻgʻridan-toʻgʻri muloqot", text: "Kodni yozadigan dasturchi bilan gaplashasiz. Oʻrtada menejerlar zanjiri yoʻq." },
-      { title: "Narx va muddat oldindan", text: "Ish boshlanishidan oldin narx, muddat va bosqichlar yozma taklifda kelishiladi." },
-      { title: "Bosqichma-bosqich", text: "Har bir bosqich natijasini oʻzingiz sinab koʻrasiz, keyin keyingisiga oʻtamiz." },
-      { title: "Kod va ma’lumotlar sizniki", text: "Toʻliq toʻlovdan soʻng manba kodi va barcha kirish huquqlari sizga topshiriladi." },
-      { title: "Ishga tushirgandan keyin ham", text: "Xatolarni tuzatamiz, yangi funksiyalar qoʻshamiz va tizim barqaror ishlashini kuzatamiz." },
+      { title: "Dasturchi bilan gaplashasiz", text: "Dasturni yozadigan odam bilan toʻgʻri gaplashasiz. Oʻrtada menejer yoʻq." },
+      { title: "Narx va muddat oldindan", text: "Ishni boshlashdan oldin narx va muddatni yozib beramiz." },
+      { title: "Qadamma-qadam", text: "Har bir qismni oʻzingiz sinab koʻrasiz. Keyin keyingisiga oʻtamiz." },
+      { title: "Kod va ma’lumotlar sizniki", text: "Toʻliq toʻlaganingizdan keyin kod va barcha parollar sizniki." },
+      { title: "Keyin ham yoningizdamiz", text: "Xato boʻlsa tuzatamiz. Yangi narsa kerak boʻlsa qoʻshamiz." },
     ],
     productEyebrow: "Oʻzimiz yaratgan mahsulot",
-    productText: "EasySale — chakana savdo uchun ERP/POS tizimi. Savdo, ombor va bir nechta filialni bitta joydan boshqarish imkonini beradi va bugun 10+ doʻkonda ishlaydi.",
-    ctaTitle: "Loyihangizni muhokama qilamiz",
-    ctaText: "4 ta qisqa savolga javob bering, narx va muddatni aytamiz.",
+    productText: "EasySale doʻkonlar uchun kassa va ombor dasturi. Savdo, ombor va filiallar bitta joyda. Bugun 10+ doʻkonda ishlaydi. Koʻrish uchun easysale.uz’ni oching.",
+    ctaTitle: "Loyihangiz haqida gaplashamiz",
+    ctaText: "4 ta oddiy savolga javob bering. 15 daqiqa ichida sizga yozamiz va narx hamda muddatni aytamiz.",
   },
   pricing: {
     metaTitle: "Narxlar: Telegram bot, sayt, internet doʻkon va ilova yaratish narxi | Nexura",
-    metaDescription: "Telegram bot $400 dan, biznes sayt $1 000 dan, internet doʻkon $3 000 dan, mobil va desktop ilova $5 000 dan. Nimalar kiradi va narx nimaga bogʻliq.",
+    metaDescription: "Telegram bot $400 dan, sayt $1 000 dan, internet doʻkon $3 000 dan, ilova $5 000 dan. Aniq narxni bilish uchun formani toʻldiring.",
     eyebrow: "Narxlar",
-    title: "Ochiq narxlar",
-    sub: "Bu boshlangʻich narxlar. Aniq narxni bepul suhbatdan keyin, loyihangizni tushunib, yozma taklifda aytamiz.",
+    title: "Narxlar",
+    sub: "Bu eng kam narxlar. Aniq narxni bilish uchun formani toʻldiring. Bepul gaplashamiz, keyin narxni yozib yuboramiz.",
     columns: { service: "Xizmat", includes: "Nimalar kiradi", timeline: "Muddat" },
     cta: "Aniq narxni bilish",
     factorsTitle: "Narx nimaga bogʻliq?",
     factors: [
-      { title: "Funksiyalar soni", text: "Qancha koʻp imkoniyat, shuncha koʻp ish. Avval eng kerakli qismini qilib, keyin kengaytirish mumkin." },
-      { title: "Sahifalar soni", text: "Sayt uchun: landing yoki bitta mahsulot sahifasi koʻp sahifali saytdan ancha arzon." },
-      { title: "Integratsiyalar", text: "1C, ombor dasturi, toʻlov tizimlari yoki yetkazib berish xizmatlari bilan bogʻlash." },
-      { title: "Platformalar", text: "Faqat web, yoki qoʻshimcha ravishda iOS, Android va desktop ilovalar." },
-      { title: "Ma’lumotlarni koʻchirish", text: "Excel yoki eski dasturdagi mahsulotlar, mijozlar va tarixni yangi tizimga oʻtkazish." },
+      { title: "Funksiyalar soni", text: "Ish koʻp boʻlsa, narx ham koʻp. Avval eng keraklisini qilsa boʻladi, qolganini keyin." },
+      { title: "Sahifalar soni", text: "Bitta sahifali sayt koʻp sahifali saytdan ancha arzon." },
+      { title: "Boshqa dasturlarga ulash", text: "1C, ombor dasturi, Click, Payme yoki yetkazib berish xizmatiga ulash." },
+      { title: "Platformalar", text: "Faqat sayt, yoki telefon va kompyuter uchun ilova ham." },
+      { title: "Eski ma’lumotlar", text: "Excel yoki eski dasturdagi tovar va mijozlarni yangi tizimga oʻtkazish." },
     ],
     paymentTitle: "Toʻlov",
-    paymentText: "Bosqichma-bosqich: ish boshlanishidan oldin birinchi bosqich uchun, keyin har bir bosqich topshirilganda. Hammasini oldindan toʻlashingiz shart emas.",
+    paymentText: "Boʻlib-boʻlib toʻlaysiz. Avval birinchi qism uchun. Keyin har bir qism tayyor boʻlganda. Hammasini oldindan toʻlamaysiz.",
     supportTitle: "Qoʻllab-quvvatlash",
-    supportText: "Ishga tushirgandan keyin xatolarni tuzatamiz, yangi funksiyalar qoʻshamiz va tizim barqaror ishlashini kuzatamiz. Oylik narx loyiha hajmiga qarab kelishiladi.",
+    supportText: "Ishga tushgandan keyin xatolarni tuzatamiz va yangi narsalar qoʻshamiz. Oylik narx loyihaga qarab boʻladi. Suhbatda aytamiz.",
   },
   notFound: {
     title: "Bu sahifa daftardagi buyurtmadek yoʻqolib qoldi.",
-    text: "Aynan shuning uchun biz tizimlar quramiz. Bosh sahifadan kerakli boʻlimni topasiz.",
-    cta: "Bosh sahifaga",
+    text: "Shuning uchun biz tizim qilamiz. Bosh sahifaga oʻting va keraklisini tanlang.",
+    cta: "Bosh sahifaga oʻtish",
   },
   servicePages: {
     "common": {
@@ -309,57 +309,57 @@ export const uz = {
       "timeline": "Muddat",
       "cases": "Loyihalarimizdan",
       "priceTitle": "Narx",
-      "priceText": "Bu boshlangʻich narx. Aniq narx funksiyalar va integratsiyalarga bogʻliq: bepul suhbatdan keyin yozma taklif beramiz.",
-      "priceLink": "Barcha narxlar va narx nimaga bogʻliq",
+      "priceText": "Bu eng kam narx. Aniq narx ishning hajmiga bogʻliq. Formani toʻldiring: bepul gaplashamiz va narxni yozib beramiz.",
+      "priceLink": "Barcha narxlarni koʻrish",
       "processTitle": "Qanday ishlaymiz",
       "steps": [
         {
           "title": "Bepul suhbat",
-          "text": "Vazifangizni tushunamiz: hozir qanday ishlaysiz, nima kerak, qaysi dasturlar bilan bogʻlash kerak."
+          "text": "Hozir qanday ishlashingizni va nima kerakligini soʻraymiz."
         },
         {
           "title": "Taklif va narx",
-          "text": "Yozma taklif yuboramiz: narx, muddat va bosqichlar."
+          "text": "Narx va muddatni yozib yuboramiz."
         },
         {
-          "title": "Ishlab chiqish",
-          "text": "Bosqichma-bosqich ishlaymiz, har bir bosqich natijasini oʻzingiz sinab koʻrasiz."
+          "title": "Ish",
+          "text": "Qadamma-qadam qilamiz. Har bir qismni oʻzingiz sinab koʻrasiz."
         },
         {
           "title": "Ishga tushirish",
-          "text": "Ishga tushiramiz, xodimlaringizga koʻrsatamiz va keyin ham qoʻllab-quvvatlaymiz."
+          "text": "Ishga tushiramiz, xodimlaringizga oʻrgatamiz va keyin ham yordam beramiz."
         }
       ],
       "faqTitle": "Savollar",
       "ctaTitle": "Sizga ham shunday tizim kerakmi?",
-      "ctaText": "4 ta qisqa savolga javob bering, narx va muddatni aytamiz."
+      "ctaText": "4 ta oddiy savolga javob bering. 15 daqiqa ichida sizga yozamiz va narx hamda muddatni aytamiz."
     },
     "telegramBot": {
       "h1": "Telegram bot yaratish",
       "titleTemplate": "Telegram bot yaratish — narxi {price} | Nexura",
-      "metaDescription": "Biznes uchun Telegram bot yaratish: buyurtma, yozilish, katalog va toʻlov. Narxi {price}, muddat 1–2 hafta. Senior dasturchilar jamoasi.",
-      "sub": "Buyurtmalar, yozilishlar va mijozlar savollari Telegram guruhda yoʻqolmasin. Bot ularni qabul qiladi, javob beradi va hammasini jadvalga yozadi.",
+      "metaDescription": "Biznes uchun Telegram bot: buyurtma, yozilish, katalog va toʻlov. Narxi {price}, 1–2 haftada tayyor. Telegram’da yozing.",
+      "sub": "Buyurtma va savollar Telegram guruhda yoʻqolmasin. Bot ularni oladi, javob beradi va jadvalga yozadi.",
       "telegramText": "Salom! Biznesim uchun Telegram bot kerak. Narx va muddat haqida bilmoqchiman.",
       "examples": [
         {
           "title": "Ustaxona va servis",
-          "text": "Buyurtma qabul qilish, navbat va tayyor boʻlganda mijozga xabar."
+          "text": "Buyurtma oladi, navbat qiladi, tayyor boʻlsa mijozga yozadi."
         },
         {
           "title": "Doʻkon va restoran",
-          "text": "Katalog yoki menyu, buyurtma va yetkazib berish manzili."
+          "text": "Katalog yoki menyu, buyurtma va manzil."
         },
         {
           "title": "Salon va klinika",
-          "text": "Qabulga yozilish, eslatmalar va bekor qilish."
+          "text": "Qabulga yozadi, eslatadi, bekor qiladi."
         }
       ],
       "includes": [
-        "Buyurtma va yozuvlarni qabul qilish",
+        "Buyurtma va yozilishlarni olish",
         "Katalog yoki menyu",
-        "Sizga va xodimlarga bildirishnomalar",
-        "Ma’lumotlarni jadvalga yozish",
-        "Serverga joylash va ishga tushirish"
+        "Sizga va xodimlarga xabar",
+        "Hammasini jadvalga yozish",
+        "Ishga tushirish"
       ],
       "timeline": "1–2 hafta",
       "cases": [
@@ -369,55 +369,55 @@ export const uz = {
       "faq": [
         {
           "q": "Telegram bot yaratish narxi qancha?",
-          "a": "Oddiy bot {price} boshlanadi. Toʻlov qabul qilish, CRM yoki ombor bilan bogʻlash, admin panel kabi funksiyalar narxni oshiradi. Aniq narxni bepul suhbatdan keyin aytamiz."
+          "a": "Oddiy bot {price}. Toʻlov olish, omborga ulash yoki boshqaruv paneli qoʻshilsa, narx oshadi. Aniq narx uchun Telegram’da yozing."
         },
         {
           "q": "Bot qancha vaqtda tayyor boʻladi?",
-          "a": "Oddiy bot odatda 1–2 haftada tayyor boʻladi. Murakkab botlarni bosqichma-bosqich topshiramiz."
+          "a": "Oddiy bot 1–2 haftada tayyor. Katta botni boʻlib-boʻlib beramiz."
         },
         {
           "q": "Bot toʻlov qabul qila oladimi?",
-          "a": "Ha, botni Click va Payme orqali toʻlov qabul qiladigan qilib ulaymiz."
+          "a": "Ha. Click va Payme orqali toʻlov oladi."
         },
         {
           "q": "Bot mijozlar savollariga oʻzi javob bera oladimi?",
-          "a": "Ha. Kerak boʻlsa, AI katalogingiz va ma’lumotlaringiz asosida mijozlarga javob beradi, murakkab savollarni esa xodimingizga yuboradi."
+          "a": "Ha. Bot katalogingizdan javob beradi. Qiyin savolni xodimingizga yuboradi."
         },
         {
           "q": "Bot ishlashi uchun nima kerak?",
-          "a": "Bot serverda ishlaydi. Uni sizning serveringizga yoki bizning serverimizga joylaymiz va hammasini oʻzimiz sozlaymiz. Bizning serverimizda boʻlsa, server xarajatini siz toʻlaysiz."
+          "a": "Bot internetdagi kompyuterda (serverda) ishlaydi. Uni sizning yoki bizning serverga qoʻyamiz va hammasini oʻzimiz sozlaymiz. Bizning serverda boʻlsa, server pulini siz toʻlaysiz."
         }
       ]
     },
     "website": {
       "h1": "Sayt yaratish",
       "titleTemplate": "Sayt yaratish — narxi {price} | Nexura",
-      "metaDescription": "Biznes uchun sayt yaratish Toshkentda: landing va koʻp sahifali saytlar, ariza formasi, asosiy SEO. Narxi {price}, muddat 2–4 hafta.",
-      "sub": "Xizmatlaringizni aniq tushuntiradigan, telefonda tez ochiladigan va mijozlardan ariza yigʻadigan sayt. Arizalar toʻgʻridan-toʻgʻri Telegram’ingizga keladi.",
+      "metaDescription": "Biznes uchun sayt yaratish Toshkentda. Bitta yoki koʻp sahifali sayt, ariza formasi, Google’da topilish. Narxi {price}, 2–4 hafta. Telegram’da yozing.",
+      "sub": "Telefonda tez ochiladigan sayt. Nima qilishingizni oddiy aytadi va mijozdan ariza oladi. Arizalar Telegram’ingizga keladi.",
       "telegramText": "Salom! Kompaniyamiz uchun sayt kerak. Narxi qancha boʻladi?",
       "examples": [
         {
           "title": "Xizmat koʻrsatuvchi kompaniyalar",
-          "text": "Xizmatlar, narxlar va ariza formasi bilan kompaniya sayti."
+          "text": "Xizmatlar, narxlar va ariza formasi bor sayt."
         },
         {
           "title": "Ishlab chiqaruvchi va distribyutorlar",
-          "text": "Mahsulot katalogi va dilerlar uchun ma’lumot."
+          "text": "Mahsulotlar va dilerlar uchun ma’lumot."
         },
         {
           "title": "Yangi mahsulot yoki aksiya",
-          "text": "Reklama uchun bitta sahifali landing."
+          "text": "Reklama uchun bitta sahifa."
         }
       ],
       "includes": [
-        "Landing (1 sahifa) yoki koʻp sahifali sayt",
-        "Telefon va kompyuterga moslashgan dizayn",
-        "Ariza formasi, arizalar Telegram’ga keladi",
-        "Google’da topilish uchun asosiy SEO",
-        "Domen va hostingni sozlash"
+        "Bitta yoki koʻp sahifali sayt",
+        "Telefonda ham, kompyuterda ham chiroyli",
+        "Ariza formasi, arizalar Telegram’ingizga keladi",
+        "Google’da topilishi uchun sozlash",
+        "Sayt manzili (domen) va joyini sozlash"
       ],
       "timeline": "2–4 hafta",
-      "note": "Landing yoki bitta mahsulot sahifasi arzonroq turadi. Narx sahifalar soniga bogʻliq.",
+      "note": "Bitta sahifali sayt arzonroq. Narx sahifalar soniga bogʻliq.",
       "cases": [
         "midea",
         "techvision"
@@ -425,36 +425,36 @@ export const uz = {
       "faq": [
         {
           "q": "Sayt yaratish narxi qancha?",
-          "a": "Biznes sayt {price} boshlanadi. Landing yoki bitta mahsulot sahifasi arzonroq: narx sahifalar soni va funksiyalarga bogʻliq."
+          "a": "Biznes sayt {price}. Bitta sahifali sayt arzonroq. Aniq narx uchun Telegram’da yozing."
         },
         {
           "q": "Sayt qancha vaqtda tayyor boʻladi?",
-          "a": "Odatda 2–4 hafta. Landing tezroq tayyor boʻladi."
+          "a": "Odatda 2–4 hafta. Bitta sahifali sayt tezroq."
         },
         {
           "q": "Saytni Google’da topish mumkin boʻladimi?",
-          "a": "Ha. Har bir sahifaga sarlavha, tavsif va texnik SEO sozlamalarini qilamiz, saytni Google Search Console’ga ulaymiz."
+          "a": "Ha. Har bir sahifani Google uchun sozlaymiz va saytni Google’ga ulaymiz."
         },
         {
           "q": "Saytni keyin oʻzim tahrirlay olamanmi?",
-          "a": "Ha. Kerak boʻlsa, matn, rasm va narxlarni oʻzingiz oʻzgartirishingiz uchun admin panel qoʻshamiz."
+          "a": "Ha. Kerak boʻlsa, matn, rasm va narxni oʻzingiz oʻzgartiradigan panel qoʻshamiz."
         },
         {
           "q": "Domen va hosting kimning nomida boʻladi?",
-          "a": "Buni loyiha boshida birga kelishamiz, sizning nomingizga rasmiylashtirish ham mumkin. Sotib olish va sozlashda yordam beramiz."
+          "a": "Buni boshida birga hal qilamiz. Sizning nomingizga qilsa ham boʻladi. Sotib olishda yordam beramiz."
         }
       ]
     },
     "ecommerce": {
       "h1": "Internet doʻkon yaratish",
       "titleTemplate": "Internet doʻkon yaratish — narxi {price} | Nexura",
-      "metaDescription": "Internet doʻkon yaratish: katalog, savatcha, onlayn toʻlov, yetkazib berish va admin panel. Ombor va 1C bilan integratsiya. Narxi {price}.",
-      "sub": "Instagram direktidan oʻz doʻkoningizga: katalog, savatcha, toʻlov va yetkazib berish. Har bir buyurtma admin panelga va Telegram’ingizga tushadi.",
+      "metaDescription": "Internet doʻkon yaratish: katalog, savatcha, onlayn toʻlov va yetkazib berish. Ombor va 1C’ga ulaymiz. Narxi {price}. Telegram’da yozing.",
+      "sub": "Instagram direkt oʻrniga oʻz doʻkoningiz. Katalog, savatcha, toʻlov va yetkazib berish. Har bir buyurtma Telegram’ingizga keladi.",
       "telegramText": "Salom! Internet doʻkon ochmoqchiman. Maslahat bera olasizmi?",
       "examples": [
         {
           "title": "Instagram’da sotayotgan doʻkonlar",
-          "text": "Direktdagi buyurtmalarni tartibli doʻkonga koʻchirish."
+          "text": "Direktdagi buyurtmalar endi bitta doʻkonda."
         },
         {
           "title": "Brend va distribyutorlar",
@@ -462,15 +462,15 @@ export const uz = {
         },
         {
           "title": "Filiallari bor savdo tarmoqlari",
-          "text": "Ombor qoldigʻi bilan bogʻlangan onlayn savdo."
+          "text": "Saytda omborda bor tovar koʻrinadi."
         }
       ],
       "includes": [
         "Katalog, qidiruv va filtrlar",
         "Savatcha va buyurtma",
         "Onlayn toʻlov va yetkazib berish",
-        "Admin panel: mahsulotlar, buyurtmalar, mijozlar",
-        "Telegram’ga buyurtma bildirishnomalari"
+        "Boshqaruv paneli: tovarlar, buyurtmalar, mijozlar",
+        "Har bir buyurtma Telegram’ga keladi"
       ],
       "timeline": "Bosqichma-bosqich",
       "cases": [
@@ -480,7 +480,7 @@ export const uz = {
       "faq": [
         {
           "q": "Internet doʻkon yaratish narxi qancha?",
-          "a": "Internet doʻkon {price} boshlanadi. Narx mahsulotlar soni, toʻlov va yetkazib berish integratsiyalari hamda ombor bilan bogʻlanishga bogʻliq."
+          "a": "Internet doʻkon {price}. Narx tovar soniga, toʻlov va yetkazib berishga, omborga ulashga bogʻliq. Aniq narx uchun Telegram’da yozing."
         },
         {
           "q": "Qanday toʻlov usullari ulanadi?",
@@ -488,24 +488,24 @@ export const uz = {
         },
         {
           "q": "Doʻkonni ombor dasturi yoki 1C bilan bogʻlasa boʻladimi?",
-          "a": "Ha. Qoldiqlar va narxlar ombor dasturingizdan avtomatik yangilanadi, buyurtmalar esa unga tushadi."
+          "a": "Ha. Qoldiq va narxlar ombor dasturingizdan oʻzi yangilanadi. Buyurtmalar unga oʻzi tushadi."
         },
         {
           "q": "Mahsulotlarni oʻzim qoʻsha olamanmi?",
-          "a": "Ha, admin panel orqali. Mavjud mahsulotlarni Excel’dan koʻchirish ham mumkin: buni suhbatda kelishamiz."
+          "a": "Ha, boshqaruv paneli orqali. Excel’dagi tovarlarni ham oʻtkazsa boʻladi. Buni suhbatda kelishamiz."
         }
       ]
     },
     "apps": {
       "h1": "Mobil va desktop ilova yaratish",
       "titleTemplate": "Mobil va desktop ilova yaratish — narxi {price} | Nexura",
-      "metaDescription": "iOS, Android, Windows va macOS uchun ilova yaratish: xodimlar va mijozlar uchun ilovalar, tizimingiz bilan bitta bazada. Narxi {price}.",
-      "sub": "Xodimlaringiz yoki mijozlaringiz uchun oʻz ilovangiz: telefon, planshet va kompyuter uchun. Ilova saytingiz va tizimingiz bilan bitta bazada ishlaydi.",
+      "metaDescription": "iOS, Android, Windows va macOS uchun ilova yaratish. Xodimlar yoki mijozlar uchun. Narxi {price}. Telegram’da yozing.",
+      "sub": "Xodimlar yoki mijozlar uchun oʻz ilovangiz. Telefon va kompyuterda ishlaydi. Saytingiz va tizimingizdagi ma’lumotlar bilan ishlaydi.",
       "telegramText": "Salom! Biznesimiz uchun mobil/desktop ilova kerak. Narx va muddat haqida bilmoqchiman.",
       "examples": [
         {
           "title": "Xodimlar uchun",
-          "text": "Sotuvchi, kuryer yoki omborchi ilovasi: buyurtma, skaner, hisobot."
+          "text": "Sotuvchi, kuryer yoki omborchi uchun: buyurtma, skaner, hisobot."
         },
         {
           "title": "Mijozlar uchun",
@@ -513,14 +513,14 @@ export const uz = {
         },
         {
           "title": "Desktop dastur",
-          "text": "Kassa, ombor yoki ofis uchun Windows va macOS dasturi."
+          "text": "Kassa, ombor yoki ofis uchun kompyuter dasturi."
         }
       ],
       "includes": [
-        "iOS va Android (React Native)",
-        "yoki Windows va macOS (Electron)",
-        "Tizimingiz bilan bitta ma’lumotlar bazasi",
-        "Push-bildirishnomalar",
+        "iPhone va Android uchun",
+        "yoki Windows va macOS kompyuterlar uchun",
+        "Tizimingiz bilan bir xil ma’lumot",
+        "Telefonga xabarlar",
         "App Store va Google Play’ga joylash"
       ],
       "timeline": "Bosqichma-bosqich",
@@ -530,48 +530,48 @@ export const uz = {
       "faq": [
         {
           "q": "Mobil ilova yaratish narxi qancha?",
-          "a": "Ilova {price} boshlanadi. iOS va Android uchun bitta kod (React Native) ishlatamiz, shuning uchun ikkala platforma alohida-alohida qilingandan arzonroq tushadi."
+          "a": "Ilova {price}. iPhone va Android uchun bitta ilova yozamiz, shuning uchun ikkitasini alohida qilishdan arzon. Aniq narx uchun Telegram’da yozing."
         },
         {
           "q": "Ilovani App Store va Google Play’ga joylaysizlarmi?",
-          "a": "Ha, joylash va doʻkonlar tekshiruvidan oʻtkazishni oʻzimiz qilamiz. Xohlasangiz, ilova sizning developer akkauntingizdan joylanadi."
+          "a": "Ha, hammasini oʻzimiz qilamiz. Xohlasangiz, ilova sizning akkauntingizdan chiqadi."
         },
         {
           "q": "Desktop ilova qaysi tizimlarda ishlaydi?",
-          "a": "Windows va macOS’da. Electron yordamida bitta ilova ikkala tizimda ishlaydi."
+          "a": "Windows va macOS’da. Bitta ilova ikkalasida ishlaydi."
         },
         {
           "q": "Ilova mavjud tizimimiz bilan ishlay oladimi?",
-          "a": "Ha. Ilova saytingiz yoki biznes tizimingiz bilan bitta bazada ishlaydi, ma’lumotlar hamma joyda bir xil boʻladi."
+          "a": "Ha. Ilova, sayt va tizimda ma’lumot bir xil boʻladi."
         }
       ]
     },
     "businessSystem": {
       "h1": "Biznesni avtomatlashtirish",
       "titleTemplate": "Biznesni avtomatlashtirish: CRM, ombor va filiallar tizimi — {price} | Nexura",
-      "metaDescription": "Biznesni avtomatlashtirish: savdo, ombor va filiallar bitta tizimda, 1C va boshqa dasturlar bilan integratsiya. Narxi {price}.",
-      "sub": "Savdo, ombor va filiallarni bitta tizimda koʻrasiz. Mavjud dasturlaringiz (1C, ombor tizimi) bilan bogʻlaymiz, takroriy ishlarni AI bajaradi.",
+      "metaDescription": "Biznesni avtomatlashtirish: savdo, ombor va filiallar bitta tizimda. 1C’ga ulaymiz. Narxi {price}. Telegram’da yozing.",
+      "sub": "Savdo, ombor va filiallar bitta tizimda. 1C kabi dasturlaringizga ulaymiz. Zerikarli ishlarni tizim oʻzi qiladi.",
       "telegramText": "Salom! Biznesimizni avtomatlashtirish (ombor/filiallar/savdo) boʻyicha gaplashmoqchiman.",
       "examples": [
         {
           "title": "Filiallari bor doʻkonlar tarmogʻi",
-          "text": "Har bir filialning savdosi va qoldigʻi real vaqtda."
+          "text": "Har bir filialning savdosi va qoldigʻi shu zahoti koʻrinadi."
         },
         {
           "title": "Ishlab chiqarish va ustaxonalar",
-          "text": "Buyurtma, xomashyo va tayyor mahsulot hisobi."
+          "text": "Buyurtma, xomashyo va tayyor tovar hisobi."
         },
         {
           "title": "Distribyutor va ulgurji savdo",
-          "text": "Mijozlar, qarzdorlik, ombor va yetkazib berish."
+          "text": "Mijozlar, qarzlar, ombor va yetkazib berish."
         }
       ],
       "includes": [
-        "Savdo, ombor va filiallar hisobi",
-        "Xodimlar rollari va huquqlari",
+        "Savdo, ombor va filiallar",
+        "Kim nimani koʻrishi va qilishi mumkin",
         "Hisobotlar",
-        "1C va boshqa dasturlar bilan integratsiya",
-        "Kerak boʻlsa AI: hujjatlarni oʻqish, yozishmalarni saralash"
+        "1C va boshqa dasturlarga ulash",
+        "Kerak boʻlsa: hujjatlarni oʻqish va xabarlarni saralash"
       ],
       "timeline": "Bosqichma-bosqich",
       "cases": [
@@ -581,23 +581,23 @@ export const uz = {
       "faq": [
         {
           "q": "Biznesni avtomatlashtirish narxi qancha?",
-          "a": "Biznes tizim {price} boshlanadi. Narx filiallar, modullar va integratsiyalar soniga bogʻliq. Avval eng kerakli qismini qilib, keyin kengaytirish mumkin."
+          "a": "Biznes tizim {price}. Narx filiallar soniga va nima kerakligiga bogʻliq. Avval eng keraklisini qilsa boʻladi. Aniq narx uchun Telegram’da yozing."
         },
         {
           "q": "Tayyor dastur olsak boʻlmaydimi?",
-          "a": "Agar tayyor dastur jarayoningizga toʻliq mos kelsa, biz ham shuni maslahat beramiz. Buyurtma tizim jarayoningiz oʻziga xos boʻlsa yoki bir nechta dasturni bogʻlash kerak boʻlganda foydali."
+          "a": "Tayyor dastur sizga toʻgʻri kelsa, oʻzimiz shuni aytamiz. Oʻz tizimingiz ishingiz boshqacha boʻlsa yoki bir nechta dasturni ulash kerak boʻlsa kerak."
         },
         {
           "q": "1C yoki mavjud ombor dasturimiz bilan bogʻlay olasizlarmi?",
-          "a": "Ha. Avval mavjud dasturingizni koʻrib chiqamiz, keyin integratsiya rejasini taklif qilamiz."
+          "a": "Ha. Avval dasturingizni koʻramiz. Keyin qanday ulashni aytamiz."
         },
         {
           "q": "Excel’dagi ma’lumotlarimiz nima boʻladi?",
-          "a": "Mahsulotlar, mijozlar va qoldiqlarni yangi tizimga koʻchiramiz, hech narsani qaytadan kiritishingiz shart emas."
+          "a": "Tovar, mijoz va qoldiqlarni yangi tizimga oʻzimiz oʻtkazamiz. Qaytadan yozishingiz shart emas."
         },
         {
           "q": "Tizimni bosqichma-bosqich joriy qilsa boʻladimi?",
-          "a": "Ha, biz shunday ishlaymiz: avval bitta jarayon yoki filial, keyin qolganlari."
+          "a": "Ha, biz shunday qilamiz. Avval bitta filial yoki bitta ish, keyin qolgani."
         }
       ]
     }
@@ -606,7 +606,7 @@ export const uz = {
     "ustaxona": {
       "name": "Ustaxona",
       "type": "Oʻz mahsulotimiz: veb-ilova va Telegram bot",
-      "text": "Ta’mirxonalar uchun bitta ilova: buyurtmalar, mijozlar va qarzlar bir joyda, mijoz esa ta’mir holatini Telegramda kuzatadi. Bitta ustaxonada 3 ustagacha bepul.",
+      "text": "Ta’mirxonalar uchun ilova. Buyurtma, mijoz va qarzlar bir joyda. Mijoz ta’mir qanday ketayotganini Telegram’da koʻradi. Bitta ustaxonada 3 ustagacha bepul.",
       "url": "https://ustaxona.uz"
     },
     "goodwellBot": {
@@ -624,64 +624,64 @@ export const uz = {
     "techvision": {
       "name": "TechVision",
       "type": "Internet doʻkon",
-      "text": "Kompyuter doʻkoni va servis markazi uchun internet doʻkon: noutbuk, kompyuter, printer va kuzatuv kameralari katalogi, savatcha va servis boʻlimi.",
+      "text": "Kompyuter doʻkoni uchun internet doʻkon. Noutbuk, kompyuter, printer va kameralar. Savatcha va ta’mir boʻlimi bor.",
       "url": "https://tech-vision.uz"
     },
     "goodwell": {
       "name": "Goodwell",
       "type": "Biznes tizim",
-      "text": "Doʻkonlar tarmogʻi uchun maxsus biznes tizim. Biz qurdik va qoʻllab-quvvatlaymiz."
+      "text": "Doʻkonlar tarmogʻi uchun maxsus tizim. Biz qildik va hozir ham qarab turibmiz."
     },
     "goodwellApp": {
       "name": "Goodwell",
       "type": "Mobil ilova",
-      "text": "Goodwell uchun qurgan va qoʻllab-quvvatlayotgan ilovamiz."
+      "text": "Goodwell uchun qilgan ilovamiz. Hozir ham qarab turibmiz."
     },
     "easysale": {
       "name": "EasySale",
       "type": "Oʻz mahsulotimiz",
-      "text": "Chakana savdo uchun ERP/POS tizimi: savdo, ombor va filiallar. 10+ doʻkonda ishlaydi.",
+      "text": "Doʻkonlar uchun kassa va ombor dasturi. 10+ doʻkonda ishlaydi.",
       "url": "https://easysale.uz"
     }
   },
   projects: {
     metaTitle: "Loyihalar: Goodwell, Midea Kitchen, EasySale | Nexura",
-    metaDescription: "Nexura loyihalari: Goodwell uchun biznes tizim, Midea Kitchen internet doʻkoni, EasySale ERP/POS, Ustaxona va Telegram botlar.",
+    metaDescription: "Biz qilgan ishlar: Goodwell, Midea Kitchen internet doʻkoni, EasySale, Ustaxona va Telegram botlar. Shunga oʻxshash kerak boʻlsa, yozing.",
     eyebrow: "Loyihalar",
-    title: "Biz qurgan tizimlar",
-    sub: "20+ loyihadan mijozlar ochiq koʻrsatishga ruxsat berganlari. Qolganlari maxfiylik kelishuvi ostida.",
+    title: "Biz qilgan ishlar",
+    sub: "20+ loyihamizdan bular koʻrsatishga ruxsat berilganlari. Qolganlari sir.",
     featuredEyebrow: "Asosiy loyiha",
     featuredTitle: "Goodwell doʻkonlar tarmogʻi",
-    featuredText: "Goodwell bilan bir nechta loyiha qildik va hozir ham qoʻllab-quvvatlaymiz. Biz haqimizda Goodwell’ning oʻzidan soʻrashingiz mumkin.",
+    featuredText: "Goodwell uchun bir nechta loyiha qildik. Hozir ham ularga qarab turibmiz. Biz haqimizda Goodwell’dan soʻrab koʻring.",
     webTitle: "Internet doʻkon",
     easysale: {
       eyebrow: "Oʻz mahsulotimiz",
-      about: "Doʻkonlar uchun kassa va ombor tizimi. Kassada sotilgan har bir tovar omborda oʻzi kamayadi, kunlik hisobot esa oʻzi tayyor boʻladi.",
-      problem: "Kichik doʻkonda savdo daftarda yoki Excel’da yoziladi: qoldiq taxminan bilinadi, tovar tugaganini kech sezasiz, kim qancha qarz ekani esa daftarda qoladi.",
+      about: "Doʻkonlar uchun kassa va ombor dasturi. Tovar sotilsa, omborda oʻzi kamayadi. Kunlik hisobot oʻzi tayyor boʻladi.",
+      problem: "Kichik doʻkonda savdo daftarga yoziladi. Omborda nima qolgani aniq emas. Tovar tugaganini kech bilasiz. Kim qancha qarzligi daftarda qoladi.",
       features: [
-        { title: "Kassa", text: "Sotuv bir necha bosishda, chek printerdan chiqadi; naqd va karta alohida hisoblanadi." },
-        { title: "Ombor", text: "Qoldiq har bir sotuvdan keyin kamayadi. Nimani qayta buyurtma qilish kerakligi roʻyxatda tayyor." },
-        { title: "Filiallar", text: "Bir nechta doʻkon bitta akkauntda: tovarni doʻkonlar orasida koʻchirasiz, har birining qoldigʻi alohida." },
-        { title: "Xodimlar", text: "Har bir sotuvchining savdosi va huquqlari. Pro’da «Tarix»: kim nimani qachon oʻzgartirgani." },
-        { title: "Hisobotlar", text: "Savdo, ombor va mijozlar boʻyicha kun, hafta va oy kesimida." },
-        { title: "Nasiya va keshbek", text: "Mijoz va yetkazib beruvchi qarzlari, akt sverka. Pro’da doimiy mijozlarga 2% keshbek." },
+        { title: "Kassa", text: "Bir necha bosishda sotasiz. Chek printerdan chiqadi. Naqd va karta alohida." },
+        { title: "Ombor", text: "Har sotuvdan keyin qoldiq kamayadi. Nimani olib kelish kerakligi roʻyxatda turadi." },
+        { title: "Filiallar", text: "Bir nechta doʻkon bitta akkauntda. Tovarni doʻkonlar orasida oʻtkazasiz." },
+        { title: "Xodimlar", text: "Har bir sotuvchi nima sotgani koʻrinadi. Pro’da kim nimani qachon oʻzgartirgani ham." },
+        { title: "Hisobotlar", text: "Kunlik, haftalik va oylik savdo, ombor va mijozlar." },
+        { title: "Nasiya va keshbek", text: "Mijoz va yetkazib beruvchi qarzlari. Pro’da doimiy mijozga 2% keshbek." },
       ],
-      platforms: "Kompyuterda va telefonda, brauzer orqali (telefonga ilova sifatida oʻrnatsa ham boʻladi). Shtrix-kod skaneri va 80 mm chek printeri bilan ishlaydi.",
+      platforms: "Kompyuter va telefonda brauzerda ochiladi. Telefonga ilova qilib qoʻysa ham boʻladi. Shtrix-kod skaneri va 80 mm chek printeri bilan ishlaydi.",
       shotAlt: "EasySale: kassa ekrani va chek",
     },
     ustaxona: {
       eyebrow: "Oʻz mahsulotimiz",
-      about: "Har qanday ta’mirxona va servis markazlari uchun platforma: telefon, noutbuk, avtomobil, kir yuvish mashinasi, konditsioner va boshqalar.",
-      problem: "Koʻp ustaxonalar hali ham daftar va telefon bilan ishlaydi. Buyurtmalar yoʻqoladi, kim qarz ekani esdan chiqadi, mijozlar esa qayta-qayta qoʻngʻiroq qiladi: “Tayyor boʻldimi?”",
+      about: "Har qanday ta’mirxona uchun: telefon, noutbuk, mashina, kir yuvish mashinasi, konditsioner va boshqalar.",
+      problem: "Koʻp ustaxonalar hali daftar va telefon bilan ishlaydi. Buyurtmalar yoʻqoladi. Kim qarzligi esdan chiqadi. Mijozlar qayta-qayta qoʻngʻiroq qiladi: “Tayyor boʻldimi?”",
       features: [
-        { title: "Aniq qadamli buyurtmalar", text: "Qabul qilindi → ta’mirlanmoqda → tayyor → topshirildi. Har bir oʻzgarish buyurtma tarixida saqlanadi." },
-        { title: "Telegram xabarlari", text: "Mijoz botga raqamini bir marta yuboradi va har bir holat oʻzgarishida xabar oladi." },
-        { title: "Mijozlar va balans", text: "Buyurtmalar, toʻlovlar va qarz bitta sahifada; qarzdorlar alohida roʻyxatda. Balans yozuvlardan hisoblanadi, qoʻlda kiritilmaydi." },
-        { title: "Ishlar va qismlar", text: "Summa bajarilgan ish va qismlardan hisoblanadi. Katalogda 14 toifa, ~930 brend, ~5400 model va ~5100 qism turi." },
-        { title: "Hisobotlar", text: "Kun, hafta yoki oy boʻyicha buyurtmalar, pul va eng koʻp ketgan qismlar; muddati oʻtganlar bir qarashda." },
-        { title: "Jamoa va baholar", text: "Ustalar havola orqali qoʻshiladi (3 kishigacha bepul), kim qabul qilgani va topshirgani yoziladi. Mijoz xizmatni Telegramda 1–5 bilan baholaydi." },
+        { title: "Aniq qadamli buyurtmalar", text: "Qabul qilindi → ta’mirda → tayyor → berildi. Har bir oʻzgarish yozib qoʻyiladi." },
+        { title: "Telegram xabarlari", text: "Mijoz botga raqamini bir marta yuboradi. Keyin har oʻzgarishda xabar oladi." },
+        { title: "Mijozlar va balans", text: "Buyurtma, toʻlov va qarz bitta sahifada. Qarzdorlar alohida roʻyxatda. Hisobni dastur oʻzi qiladi." },
+        { title: "Ishlar va qismlar", text: "Narx qilingan ish va qismlardan oʻzi hisoblanadi. Katalogda 14 toifa, ~930 brend, ~5400 model va ~5100 qism turi." },
+        { title: "Hisobotlar", text: "Kun, hafta yoki oy boʻyicha buyurtma, pul va eng koʻp ketgan qismlar. Kechikkanlar darrov koʻrinadi." },
+        { title: "Jamoa va baholar", text: "Ustalar havola orqali qoʻshiladi (3 kishigacha bepul). Kim olgani va kim bergani yoziladi. Mijoz Telegram’da 1 dan 5 gacha baho beradi." },
       ],
-      platforms: "Kompyuterda va telefonda (telefonga ilova sifatida oʻrnatiladi). Mijoz xabarlarni Telegramda oladi. Oʻzbek va rus tillarida.",
+      platforms: "Kompyuter va telefonda ishlaydi. Mijoz xabarni Telegram’da oladi. Oʻzbek va rus tilida.",
       stackTitle: "Texnologiyalar",
       appLabel: "Ilova",
       botLabel: "Telegram bot",
@@ -690,7 +690,7 @@ export const uz = {
   },
   thanks: {
     metaTitle: "Rahmat! | Nexura",
-    meanwhile: "Kutayotganingizda loyihalarimiz bilan tanishing:",
+    meanwhile: "Kutayotganda ishlarimizni koʻring:",
   },
   mobileBar: { telegram: "Telegram", call: "Qoʻngʻiroq" },
 };

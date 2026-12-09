@@ -15,6 +15,8 @@
 - Ship in the phases in §11. **Phase A ("lead-ready") comes before anything pretty.**
 - The site must **not look AI-generated** (§5 and §6). Every page should look designed by a person with taste, for *this* company.
 - Build the copy around the drafts in this file. Keep Uzbek natural, Russian native-sounding (not machine-translated), English plain and senior.
+- **Copy rule (founder, 2026-12-09): 3rd-grade reading level.** Short words, short sentences, no jargon, in all 3 languages. "Senior" means the tone is confident, not that the words are hard.
+- **Every section and page tells the visitor the next step**: a clear CTA saying what to do and what happens after ("Telegram'da yozing — 15 daqiqada javob beramiz"). No section ends with nothing to do.
 
 ---
 

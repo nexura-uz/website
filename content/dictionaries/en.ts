@@ -4,7 +4,7 @@ export const en: Dictionary = {
   meta: {
     homeTitle: "Custom Software Development Company in Uzbekistan | Nexura",
     homeDescription:
-      "A senior team from Uzbekistan building business systems, integrations and e-commerce, from a Telegram bot to a nationwide retail system.",
+      "We build software for businesses: Telegram bots, websites, online stores, apps and business systems. Tell us what you need and we reply within one business day.",
   },
   nav: {
     services: "Services",
@@ -23,40 +23,40 @@ export const en: Dictionary = {
       title: "Telegram bots",
       note: "Orders, bookings, catalogs",
       problem: "Orders getting lost in a Telegram group?",
-      line: "A bot that takes orders and bookings, shows your catalog and logs everything to a table. With AI, it can also answer customer questions from your catalog.",
+      line: "A bot takes orders, shows your catalog and writes everything to a table. It can also answer customer questions by itself.",
     },
     website: {
       title: "Websites",
       note: "Company and service sites",
       problem: "Customers can’t find you on Google?",
-      line: "A fast site that explains what you do in plain words and collects inquiries.",
+      line: "A fast site. It says what you do in plain words and collects requests.",
     },
     ecommerce: {
       title: "E-commerce",
-      note: "Payments, delivery, admin panel",
-      problem: "Outgrown selling through Instagram DMs?",
-      line: "Catalog, cart, payments and delivery, with every order landing in your admin panel.",
+      note: "Payment, delivery, control panel",
+      problem: "Selling in Instagram DMs is getting hard?",
+      line: "Catalog, cart, payment and delivery. You see every order in one place.",
     },
     apps: {
       title: "Mobile & desktop apps",
       note: "iOS, Android, Windows, macOS",
       problem: "Need your own app for staff or customers?",
-      line: "Apps for phones, tablets and computers, running on the same data as your system.",
+      line: "An app for phones and computers. It uses the same data as your system.",
     },
     businessSystem: {
       title: "Business systems & integrations",
-      note: "Warehouse, branches, sales, ERP",
-      problem: "Still running stock and branches in Excel?",
-      line: "Sales, stock and branches in one system, connected to the software you already use, with AI handling routine work like reading documents and sorting messages.",
+      note: "Stock, branches, sales",
+      problem: "Stock and branches still in Excel?",
+      line: "Sales, stock and branches in one system. We connect it to the software you already use. The system does the boring work for you.",
     },
   },
   hero: {
     title: "Custom software that runs real businesses",
-    sub: "A senior team from Uzbekistan building business systems, integrations and e-commerce, from a Telegram bot to a nationwide retail system.",
+    sub: "An experienced team from Uzbekistan. We build anything from a small Telegram bot to a big system for a store chain. Book a call to get a price and a timeline.",
     primary: "Book a 20-min call",
     telegram: "or message us on Telegram",
     platforms: "Web · iOS · Android · Windows · macOS",
-    trust: "Midea Kitchen, Goodwell and 10+ retail stores run on software we built.",
+    trust: "Midea Kitchen, Goodwell and 10+ stores use software we built.",
     telegramText: "Hi! I found Nexura on your website and would like to discuss a project.",
   },
   sheet: {
@@ -75,15 +75,15 @@ export const en: Dictionary = {
   clients: { label: "Our clients", stores: "10+ stores on EasySale" },
   servicesSection: {
     eyebrow: "Services",
-    title: "From a small bot to a company-wide system",
-    sub: "Every project starts with a clear scope, price and timeline, ships in stages, and is supported after launch.",
+    title: "From a small bot to a big system",
+    sub: "First we agree on price and time. Then we build in steps. After launch, we keep helping. Pick what you need to learn more.",
     more: "Learn more",
   },
   contact: {
     metaTitle: "Contact | Nexura",
-    metaDescription: "Tell us about your project. We reply within one business day with next steps, a rough price range and timeline.",
-    title: "Let’s talk about your project",
-    sub: "Four quick questions. We’ll come back with a rough price range, timeline and next steps.",
+    metaDescription: "Answer four simple questions. We reply within one business day with a price range and a timeline.",
+    title: "Tell us about your project",
+    sub: "Four simple questions. It takes one minute. Then we write back with a price range and a timeline.",
     response: "We reply within one business day (UTC+5).",
     or: "Or reach us directly:",
     telegram: "Message on Telegram",
@@ -119,7 +119,7 @@ export const en: Dictionary = {
       },
       optional: "optional",
       contactHint: "",
-      consent: "I agree to my details being used to contact me.",
+      consent: "You can use my details to contact me.",
       back: "Back",
       submit: "Send",
       sending: "Sending…",
@@ -129,18 +129,18 @@ export const en: Dictionary = {
         phone: "Please check the phone number",
         telegram: "Invalid username: @username",
         email: "Please check your email",
-        consent: "Your consent is required",
+        consent: "Please tick the box to continue",
         server: "Couldn’t send. Please try again or message us on Telegram.",
       },
       success: {
-        title: "Thank you! We got your message.",
-        text: "We’ll reply within one business day.",
-        telegram: "Faster: message us on Telegram",
+        title: "Thank you! We got your request.",
+        text: "What happens next: we reply within one business day with a price range and a time for a short call. Keep an eye on your email.",
+        telegram: "Need it faster? Message us on Telegram",
       },
     },
   },
   footer: {
-    tagline: "Custom software that runs real businesses, from a Telegram bot to a company-wide system.",
+    tagline: "Software for real businesses. Have a question? Message us on Telegram.",
     services: "Services",
     company: "Company",
     contact: "Contact",
@@ -150,52 +150,52 @@ export const en: Dictionary = {
   },
   privacy: {
     metaTitle: "Privacy Policy | Nexura",
-    metaDescription: "What data the Nexura website collects, why we use it and where it is stored.",
+    metaDescription: "What data we collect on this site, why, and where we keep it.",
     title: "Privacy policy",
     updated: "Last updated: October 26, 2026",
-    intro: "This page explains what data nexura.uz collects, why we use it and where it is stored.",
+    intro: "This page says what data we collect, why we need it and where we keep it.",
     sections: [
       {
         title: "What we collect",
-        body: ["When you fill in the contact form:"],
+        body: ["If you fill in the form:"],
         list: [
-          "your name, phone number, Telegram username or email;",
-          "your company name and a note about the project (if you add them);",
-          "the service you picked, a rough budget and timeline.",
+          "your name, phone, Telegram or email;",
+          "your company name and a few words about your project (if you add them);",
+          "the service, budget and timeline you picked.",
         ],
-        after: "Automatically: which link or ad brought you to the site (UTM tags, the previous page, the date of your first visit). This is kept in your browser’s storage and sent only together with your inquiry.",
+        after: "One more thing: which link or ad brought you here, and the day you first came. This stays in your browser. We only get it together with your request.",
       },
       {
         title: "Why we use it",
         body: [
-          "Only to contact you, discuss your project and prepare a proposal. We don’t send marketing emails, sell your data or share it with third parties.",
+          "Only to contact you, talk about your project and give you a price. We don’t send ads. We don’t sell your data or give it to anyone.",
         ],
       },
       {
         title: "Where it is stored",
         body: [
-          "Your inquiry is sent by a Telegram bot to our team’s private Telegram group. Inquiries are not stored on the website’s servers. Our hosting provider (Vercel) may keep technical logs (IP address, browser type) for a short time.",
+          "A bot sends your request to our team’s private Telegram group. The website does not keep it. The service that runs the site (Vercel) may keep your IP address and browser type for a short time.",
         ],
       },
       {
         title: "How long we keep it",
-        body: ["For as long as we discuss your project and up to 12 months after. You can ask us to delete it at any time."],
+        body: ["While we talk about your project and up to 12 months after. Want it deleted? Message us on Telegram."],
       },
       {
         title: "Cookies and browser storage",
         body: [
-          "We use Google Analytics to improve the site: which pages were opened, which buttons were clicked and where visitors came from. Analytics cookies are set only if you accept; if you decline, Google receives only cookieless, aggregated measurements. No names, phone numbers or other personal data are sent to analytics. Your browser’s storage also keeps which link brought you here and your cookie choice. No advertising tools are used.",
+          "We use Google Analytics to make the site better. It sees which pages were opened, which buttons were clicked and where visitors came from. Cookies are turned on only if you click “Accept”. If you decline, Google only gets total numbers. Your name and phone never go to Google. Your browser also keeps which link brought you here and your cookie choice. We use no ad tools.",
         ],
       },
       {
         title: "Your rights",
-        body: ["You can ask us to show, correct or delete the data we hold about you. Message us on Telegram or call."],
+        body: ["You can ask us to show, fix or delete your data. Message us on Telegram or call."],
       },
     ],
     contactTitle: "Contact",
   },
   cookie: {
-    text: "We use Google Analytics cookies to improve this site. No personal data is collected.",
+    text: "We use cookies to make this site better. We don’t collect your name or phone. Is that OK?",
     link: "Learn more",
     ok: "Accept",
     decline: "Decline",
@@ -208,44 +208,44 @@ export const en: Dictionary = {
     items: [
       {
         q: "How much does custom software development cost?",
-        a: "It depends on scope and integrations. After a free 20-minute call we send a written proposal with a fixed price range, timeline and stages.",
+        a: "It depends on what you need. Book a free 20-minute call. After it, we send you a price range and a timeline in writing.",
       },
       {
         q: "How long does a project take?",
-        a: "A simple Telegram bot usually takes 1–2 weeks and a business website 2–4 weeks. E-commerce, apps and business systems ship in stages, so you see the first working part within a few weeks.",
+        a: "A simple bot takes 1–2 weeks. A website takes 2–4 weeks. Big projects come in parts. You see the first working part in a few weeks.",
       },
       {
         q: "Can you integrate with the software we already use?",
-        a: "Yes, it’s a core part of our work. We review your current setup first, then propose an integration plan.",
+        a: "Yes, this is our main work. First we look at your software. Then we tell you how to connect it. Tell us what you use on the call.",
       },
       {
         q: "Can you add AI to our system?",
-        a: "Yes, where it pays off: a Telegram bot answering customer questions from your catalog, or a system that reads documents and sorts messages. We add AI as part of your system, not as a separate product.",
+        a: "Yes, when it helps. For example, a bot answers customers from your catalog. Or the system reads documents and sorts messages by itself. AI is part of your system, not a separate product.",
       },
       {
         q: "Do you support the product after launch?",
-        a: "Yes. After launch we fix issues, add features and keep the system running reliably.",
+        a: "Yes. If something breaks, we fix it. If you need something new, we add it. We make sure the system keeps running.",
       },
       {
         q: "Who owns the code and data?",
-        a: "You do. Once the project is paid in full, we hand over the source code, the database and all access.",
+        a: "You do. When you pay in full, we give you the code, the data and all passwords.",
       },
       {
         q: "We’re not in Uzbekistan. How do we work together?",
-        a: "We work remotely with clients across Uzbekistan and abroad, in English, Russian or Uzbek, over calls and video meetings. You test the result of every stage yourself.",
+        a: "We work online, in English, Russian or Uzbek. We talk on calls and video. You test every part yourself. Wherever you are, book a call to start.",
       },
       {
         q: "How does payment work?",
-        a: "In stages: the first stage before work starts, then each stage on delivery. You never pay for everything upfront.",
+        a: "In parts. You pay for the first part before we start. Then you pay for each part when it is done. You never pay for everything at once.",
       },
     ],
   },
   about: {
     metaTitle: "About: a senior software team from Uzbekistan | Nexura",
-    metaDescription: "Nexura is a team of 5 developers, 3 of them senior. 20+ projects delivered, and our own product EasySale runs in 10+ stores.",
+    metaDescription: "We are 5 developers. 3 of us have 5+ years of experience. We have built 20+ projects. Book a call to talk about yours.",
     eyebrow: "About",
     title: "Small team. Senior experience.",
-    sub: "We’re a team of 5 developers, three of them senior with 5+ years each. You discuss your project with the people who write the code, not with an account manager.",
+    sub: "We are 5 developers. Three of us have done this for 5+ years. You talk to the people who write the code, not to a manager.",
     facts: [
       { n: "5", label: "developers" },
       { n: "3", label: "senior developers, 5+ years each" },
@@ -253,29 +253,29 @@ export const en: Dictionary = {
       { n: "10+", label: "stores run on EasySale" },
     ],
     teamTitle: "Team and stack",
-    teamSub: "Each area is covered by someone who has done it for years.",
+    teamSub: "Each job is done by someone who has done it for years.",
     team: [
-      { area: "Backend & systems", tools: "Python, Java", note: "APIs, integrations, databases" },
-      { area: "Frontend", tools: "Next.js, React, Vue", note: "Websites, admin panels, e-commerce" },
+      { area: "Backend & systems", tools: "Python, Java", note: "The inside of the system, connecting software" },
+      { area: "Frontend", tools: "Next.js, React, Vue", note: "Websites, control panels, online stores" },
       { area: "Mobile", tools: "React Native", note: "iOS and Android apps" },
       { area: "Desktop", tools: "Electron", note: "Windows and macOS apps" },
     ],
     principlesTitle: "How we work",
     principles: [
-      { title: "Direct line to developers", text: "You talk to the developer who writes the code. No chain of managers." },
-      { title: "Price and timeline upfront", text: "Scope, price, timeline and stages are agreed in a written proposal before work starts." },
-      { title: "Delivered in stages", text: "You test the result of each stage before we move to the next one." },
-      { title: "You own the code and data", text: "Once paid in full, you get the source code and all access." },
-      { title: "Support after launch", text: "We fix issues, add features and keep the system running reliably." },
+      { title: "Talk to the developer", text: "You talk to the person who writes the code. No managers in between." },
+      { title: "Price and timeline upfront", text: "Before we start, we write down the price and the timeline." },
+      { title: "Step by step", text: "You test each part. Then we move to the next one." },
+      { title: "You own the code and data", text: "When you pay in full, the code and all passwords are yours." },
+      { title: "Help after launch", text: "If something breaks, we fix it. If you need something new, we add it." },
     ],
     productEyebrow: "Our own product",
-    productText: "EasySale is a retail ERP/POS system: sales, stock and multiple branches in one place. It runs in 10+ stores today.",
+    productText: "EasySale is a till and stock system for shops. Sales, stock and branches are in one place. It runs in 10+ stores today. See it at easysale.uz.",
     ctaTitle: "Let’s talk about your project",
-    ctaText: "Answer four quick questions and we’ll come back with a price range and timeline.",
+    ctaText: "Answer four simple questions. We write back within one business day with a price range and a timeline.",
   },
   notFound: {
     title: "This page got lost like an order in a paper notebook.",
-    text: "That’s exactly why we build systems. You’ll find what you need on the homepage.",
+    text: "That’s why we build systems. Go to the homepage and pick what you need.",
     cta: "Go to homepage",
   },
   servicePages: {
@@ -286,57 +286,57 @@ export const en: Dictionary = {
       "timeline": "Timeline",
       "cases": "From our work",
       "priceTitle": "Pricing",
-      "priceText": "Every project is quoted after a free 20-minute call: a written proposal with scope, price range, timeline and stages.",
+      "priceText": "Book a free 20-minute call. After it, we send you a price range and a timeline in writing.",
       "priceLink": "",
       "processTitle": "How we work",
       "steps": [
         {
           "title": "Free call",
-          "text": "We learn how you work today, what you need and which systems to connect."
+          "text": "We ask how you work today and what you need."
         },
         {
           "title": "Proposal",
-          "text": "A written proposal with scope, price, timeline and stages."
+          "text": "We send the price and the timeline in writing."
         },
         {
           "title": "Build",
-          "text": "We ship in stages, and you test the result of each one."
+          "text": "We build in steps. You test each part."
         },
         {
           "title": "Launch",
-          "text": "We launch, onboard your team and keep supporting the product."
+          "text": "We launch, teach your team and keep helping."
         }
       ],
       "faqTitle": "FAQ",
       "ctaTitle": "Need something like this?",
-      "ctaText": "Answer four quick questions and we’ll come back with a price range and timeline."
+      "ctaText": "Answer four simple questions. We write back within one business day with a price range and a timeline."
     },
     "telegramBot": {
       "h1": "Telegram bot development",
       "titleTemplate": "Telegram Bot Development | Nexura",
-      "metaDescription": "Telegram bots for business: orders, bookings, catalogs and payments, built by a senior team from Uzbekistan.",
-      "sub": "Stop losing orders, bookings and customer questions in Telegram groups. A bot takes them in, answers, and logs everything to a table.",
+      "metaDescription": "Telegram bots for business: orders, bookings, catalogs and payments. Ready in 1–2 weeks. Book a free call.",
+      "sub": "Stop losing orders and questions in Telegram groups. A bot takes them, answers and writes everything to a table.",
       "telegramText": "Hi! I’m interested in a Telegram bot for my business. Could we discuss scope and timeline?",
       "examples": [
         {
           "title": "Workshops and service businesses",
-          "text": "Order intake, queues and a message when the job is done."
+          "text": "Takes orders, keeps a queue, messages the customer when the job is done."
         },
         {
           "title": "Shops and restaurants",
-          "text": "Catalog or menu, ordering and delivery address."
+          "text": "Catalog or menu, orders and address."
         },
         {
           "title": "Salons and clinics",
-          "text": "Bookings, reminders and cancellations."
+          "text": "Books, reminds and cancels."
         }
       ],
       "includes": [
-        "Order and booking intake",
+        "Takes orders and bookings",
         "Catalog or menu",
-        "Notifications to you and your staff",
-        "Data logged to a table",
-        "Server setup and launch"
+        "Messages to you and your staff",
+        "Writes everything to a table",
+        "Launch"
       ],
       "timeline": "1–2 weeks",
       "cases": [
@@ -346,51 +346,51 @@ export const en: Dictionary = {
       "faq": [
         {
           "q": "How much does a Telegram bot cost?",
-          "a": "It depends on the features: payments, CRM or stock integration and an admin panel all add scope. We quote after a free 20-minute call."
+          "a": "It depends on what it does. Payments, stock or a control panel add to the price. Book a free 20-minute call to get a price."
         },
         {
           "q": "How long does it take?",
-          "a": "A simple bot usually takes 1–2 weeks. Complex bots ship in stages."
+          "a": "A simple bot takes 1–2 weeks. A big bot comes in parts."
         },
         {
           "q": "Can the bot take payments?",
-          "a": "Yes, we connect local payment providers such as Click and Payme."
+          "a": "Yes. In Uzbekistan it works with Click and Payme."
         },
         {
           "q": "Can the bot answer customers by itself?",
-          "a": "Yes. With AI it answers from your catalog and data, and hands complex questions to your staff."
+          "a": "Yes. It answers from your catalog. Hard questions go to your staff."
         }
       ]
     },
     "website": {
       "h1": "Web development",
       "titleTemplate": "Web Development Company in Uzbekistan | Nexura",
-      "metaDescription": "Business websites and landing pages built by a senior team from Uzbekistan: fast, mobile-first, with lead forms and technical SEO.",
-      "sub": "A site that explains what you do in plain words, loads fast on phones and collects inquiries straight into your Telegram or inbox.",
+      "metaDescription": "Business websites that load fast on phones, collect requests and show up on Google. Book a free call.",
+      "sub": "A site that loads fast on phones. It says what you do in plain words and sends requests to your Telegram or email.",
       "telegramText": "Hi! We need a website for our company. Could we discuss scope and timeline?",
       "examples": [
         {
           "title": "Service companies",
-          "text": "A company site with services, pricing and a contact form."
+          "text": "A site with services, prices and a contact form."
         },
         {
           "title": "Manufacturers and distributors",
-          "text": "Product catalog and information for dealers."
+          "text": "Products and info for dealers."
         },
         {
           "title": "Product launches and campaigns",
-          "text": "A single landing page for your ads."
+          "text": "One page for your ads."
         }
       ],
       "includes": [
-        "A landing page or multi-page site",
-        "Design for phones and desktops",
-        "Lead form with instant notifications",
-        "Technical SEO so Google can find you",
+        "One page or many pages",
+        "Looks good on phones and computers",
+        "A form that sends you each request right away",
+        "Set up so Google can find you",
         "Domain and hosting setup"
       ],
       "timeline": "2–4 weeks",
-      "note": "A landing or single product page costs less. Price depends on the number of pages.",
+      "note": "A one-page site costs less. The price depends on the number of pages.",
       "cases": [
         "midea",
         "techvision"
@@ -398,48 +398,48 @@ export const en: Dictionary = {
       "faq": [
         {
           "q": "How much does a website cost?",
-          "a": "It depends mostly on the number of pages and features. A landing page costs less than a multi-page site. We quote after a free call."
+          "a": "It depends mostly on the number of pages. One page costs less. Book a free call to get a price."
         },
         {
           "q": "How long does it take?",
-          "a": "Usually 2–4 weeks; a landing page is faster."
+          "a": "Usually 2–4 weeks. One page is faster."
         },
         {
           "q": "Will the site be found on Google?",
-          "a": "Yes. Every page gets proper titles, descriptions and technical SEO, and we connect the site to Google Search Console."
+          "a": "Yes. We set up every page for Google and connect the site to Google."
         },
         {
           "q": "Can I edit the site myself?",
-          "a": "Yes. If you need it, we add an admin panel for texts, images and prices."
+          "a": "Yes. If you need it, we add a panel where you change text, pictures and prices."
         }
       ]
     },
     "ecommerce": {
       "h1": "E-commerce development",
       "titleTemplate": "E-commerce Development | Nexura",
-      "metaDescription": "Online stores with catalog, cart, payments, delivery and an admin panel, integrated with your warehouse or ERP.",
-      "sub": "Your own store instead of Instagram DMs: catalog, cart, payments and delivery, with every order landing in your admin panel and Telegram.",
+      "metaDescription": "Online stores with catalog, cart, payment and delivery, connected to your stock system. Book a free call.",
+      "sub": "Your own store instead of Instagram DMs. Catalog, cart, payment and delivery. Every order comes to your Telegram.",
       "telegramText": "Hi! I’m planning an online store. Could we discuss it?",
       "examples": [
         {
           "title": "Shops selling on Instagram",
-          "text": "Moving orders from DMs to a proper store."
+          "text": "Orders from DMs now in one store."
         },
         {
           "title": "Brands and distributors",
-          "text": "The brand’s official online store."
+          "text": "The brand’s own online store."
         },
         {
           "title": "Retail chains with branches",
-          "text": "Online sales tied to real stock levels."
+          "text": "The site shows what is in stock."
         }
       ],
       "includes": [
         "Catalog, search and filters",
-        "Cart and checkout",
-        "Online payments and delivery",
-        "Admin panel: products, orders, customers",
-        "Order notifications in Telegram"
+        "Cart and order",
+        "Online payment and delivery",
+        "Control panel: products, orders, customers",
+        "Every order comes to Telegram"
       ],
       "timeline": "In stages",
       "cases": [
@@ -449,47 +449,47 @@ export const en: Dictionary = {
       "faq": [
         {
           "q": "How much does an online store cost?",
-          "a": "It depends on the catalog size, payment and delivery integrations, and warehouse sync. We quote after a free call."
+          "a": "It depends on how many products you have, payment, delivery and stock. Book a free call to get a price."
         },
         {
           "q": "Which payment methods can you connect?",
-          "a": "Local providers such as Click and Payme, plus cash on delivery. For other markets, we pick the right provider on the call."
+          "a": "In Uzbekistan: Click, Payme and cash on delivery. For other countries, we pick one together on the call."
         },
         {
-          "q": "Can the store sync with our warehouse or ERP?",
-          "a": "Yes. Stock and prices update automatically from your system, and orders flow back into it."
+          "q": "Can the store connect to our stock system?",
+          "a": "Yes. Stock and prices update from your system by themselves. Orders go back into it by themselves."
         },
         {
           "q": "Can I add products myself?",
-          "a": "Yes, through the admin panel. Importing your existing products from Excel is also possible; we’ll agree on it on the call."
+          "a": "Yes, in the control panel. We can also move your products from Excel. We agree on it on the call."
         }
       ]
     },
     "apps": {
       "h1": "Mobile & desktop app development",
       "titleTemplate": "Mobile App Development in Uzbekistan | Nexura",
-      "metaDescription": "Apps for iOS, Android, Windows and macOS for your staff or customers, running on the same data as your system.",
-      "sub": "Your own app for staff or customers on phones, tablets and computers, running on the same database as your website and system.",
+      "metaDescription": "Apps for iOS, Android, Windows and macOS, for your staff or customers. Book a free call.",
+      "sub": "Your own app for staff or customers. It runs on phones and computers and uses the same data as your website and system.",
       "telegramText": "Hi! We need a mobile/desktop app for our business. Could we discuss scope and timeline?",
       "examples": [
         {
           "title": "For your staff",
-          "text": "Apps for sellers, couriers or warehouse staff: orders, scanning, reports."
+          "text": "For sellers, couriers or warehouse staff: orders, scanning, reports."
         },
         {
           "title": "For your customers",
-          "text": "Ordering, loyalty points and notifications."
+          "text": "Orders, points and messages."
         },
         {
           "title": "Desktop software",
-          "text": "Point of sale, warehouse or office apps for Windows and macOS."
+          "text": "Till, warehouse or office apps for computers."
         }
       ],
       "includes": [
-        "iOS and Android (React Native)",
-        "or Windows and macOS (Electron)",
-        "One database shared with your system",
-        "Push notifications",
+        "For iPhone and Android",
+        "or for Windows and macOS computers",
+        "The same data as your system",
+        "Messages on the phone",
         "App Store and Google Play publishing"
       ],
       "timeline": "In stages",
@@ -499,48 +499,48 @@ export const en: Dictionary = {
       "faq": [
         {
           "q": "How much does a mobile app cost?",
-          "a": "It depends on scope. We use one codebase for iOS and Android (React Native), which costs less than building two separate apps. We quote after a free call."
+          "a": "It depends on what it does. We build one app for both iPhone and Android, so it costs less than two. Book a free call to get a price."
         },
         {
           "q": "Do you publish to the App Store and Google Play?",
-          "a": "Yes, we handle publishing and store review. If you prefer, the app is published from your own developer account."
+          "a": "Yes, we do all of it. If you want, the app comes out under your own account."
         },
         {
           "q": "Which systems does the desktop app run on?",
-          "a": "Windows and macOS: with Electron, one app runs on both."
+          "a": "Windows and macOS. One app runs on both."
         },
         {
           "q": "Will the app work with our existing system?",
-          "a": "Yes. It shares one database with your website or business system, so data is the same everywhere."
+          "a": "Yes. The app, the website and the system all have the same data."
         }
       ]
     },
     "businessSystem": {
       "h1": "Custom business systems & integrations",
       "titleTemplate": "Custom ERP Development & Systems Integration | Nexura",
-      "metaDescription": "Custom ERP, warehouse and multi-branch systems, integrated with the software you already use. Built by a senior team from Uzbekistan.",
-      "sub": "Sales, stock and branches in one system, connected to the software you already use, with AI handling routine work.",
+      "metaDescription": "Custom systems for sales, stock and branches, connected to the software you already use. Book a free call.",
+      "sub": "Sales, stock and branches in one system. We connect it to the software you already use. The system does the boring work for you.",
       "telegramText": "Hi! We’d like to discuss a custom business system (warehouse/branches/sales).",
       "examples": [
         {
           "title": "Retail chains with branches",
-          "text": "Sales and stock for every branch in real time."
+          "text": "Sales and stock for every branch, right away."
         },
         {
           "title": "Manufacturing and workshops",
-          "text": "Orders, materials and finished goods tracking."
+          "text": "Orders, materials and finished goods."
         },
         {
           "title": "Distribution and wholesale",
-          "text": "Customers, receivables, stock and delivery."
+          "text": "Customers, debts, stock and delivery."
         }
       ],
       "includes": [
-        "Sales, stock and branch accounting",
-        "Staff roles and permissions",
+        "Sales, stock and branches",
+        "Who can see and do what",
         "Reports",
-        "Integrations with ERP/accounting software",
-        "AI where it pays off: documents and message triage"
+        "Connecting to your accounting software",
+        "If needed: reading documents and sorting messages"
       ],
       "timeline": "In stages",
       "cases": [
@@ -550,19 +550,19 @@ export const en: Dictionary = {
       "faq": [
         {
           "q": "How much does a custom business system cost?",
-          "a": "It depends on the number of branches, modules and integrations. We usually start with the most critical part and expand. We quote after a free call."
+          "a": "It depends on how many branches you have and what you need. We start with the most important part. Book a free call to get a price."
         },
         {
           "q": "Why not buy off-the-shelf software?",
-          "a": "If an existing product fits your processes, we’ll tell you so. Custom makes sense when your processes are unusual or several systems need to work together."
+          "a": "If ready-made software fits you, we will tell you. Your own system makes sense when you work in your own way, or several programs must work together."
         },
         {
           "q": "Can you integrate with the software we already use?",
-          "a": "Yes. We review your current setup first, then propose an integration plan."
+          "a": "Yes. First we look at your software. Then we tell you how to connect it."
         },
         {
           "q": "Can we roll it out in stages?",
-          "a": "Yes, that’s how we work: one process or branch first, then the rest."
+          "a": "Yes, that’s how we do it. One branch or one task first, then the rest."
         }
       ]
     }
@@ -571,7 +571,7 @@ export const en: Dictionary = {
     "ustaxona": {
       "name": "Ustaxona",
       "type": "Our own product: web app and Telegram bot",
-      "text": "One app for repair shops: orders, customers and debts in one place, and the customer follows the repair in Telegram.",
+      "text": "An app for repair shops. Orders, customers and debts in one place. The customer sees how the repair is going in Telegram.",
       "url": "https://ustaxona.uz"
     },
     "goodwellBot": {
@@ -589,64 +589,64 @@ export const en: Dictionary = {
     "techvision": {
       "name": "TechVision",
       "type": "E-commerce",
-      "text": "An online store for a computer shop and service center: a catalog of laptops, PCs, printers and security cameras, with a cart and a repair section.",
+      "text": "An online store for a computer shop. Laptops, PCs, printers and cameras. It has a cart and a repair section.",
       "url": "https://tech-vision.uz"
     },
     "goodwell": {
       "name": "Goodwell",
       "type": "Business system",
-      "text": "A custom business system for a retail chain. We built it and we support it."
+      "text": "A custom system for a store chain. We built it and still look after it."
     },
     "goodwellApp": {
       "name": "Goodwell",
       "type": "Mobile app",
-      "text": "An app we built for Goodwell and still support."
+      "text": "An app we built for Goodwell and still look after."
     },
     "easysale": {
       "name": "EasySale",
       "type": "Our own product",
-      "text": "A retail ERP/POS system for sales, stock and branches, running in 10+ stores.",
+      "text": "A till and stock system for shops. It runs in 10+ stores.",
       "url": "https://easysale.uz"
     }
   },
   projects: {
     metaTitle: "Our Work: Goodwell, Midea Kitchen, EasySale | Nexura",
-    metaDescription: "Selected work by Nexura: a business system for Goodwell, the Midea Kitchen online store, EasySale ERP/POS, the Ustaxona repair-shop app and Telegram bots.",
+    metaDescription: "Our work: Goodwell, the Midea Kitchen online store, EasySale, Ustaxona and Telegram bots. Need something like it? Book a call.",
     eyebrow: "Work",
-    title: "Systems we’ve built",
-    sub: "Selected from 20+ projects: the ones our clients allow us to show. The rest are under NDA.",
+    title: "What we’ve built",
+    sub: "From 20+ projects, these are the ones clients let us show. The rest are secret.",
     featuredEyebrow: "Flagship project",
     featuredTitle: "Goodwell shop network",
-    featuredText: "Several projects for Goodwell, all still supported by us. Ask Goodwell about working with us.",
+    featuredText: "We built several projects for Goodwell and still look after them. Ask Goodwell about us.",
     webTitle: "E-commerce",
     easysale: {
       eyebrow: "Our own product",
-      about: "A point-of-sale and stock system for shops. Every item sold at the till comes off the stock by itself, and the daily report builds itself.",
-      problem: "Small shops track sales in a notebook or Excel: stock levels are a guess, you notice an item ran out too late, and who owes you what stays in a notebook.",
+      about: "A till and stock system for shops. When you sell an item, it leaves the stock by itself. The daily report makes itself.",
+      problem: "Small shops write sales in a notebook. Nobody knows what is left in stock. You see an item ran out too late. Who owes what stays in the notebook.",
       features: [
-        { title: "Till", text: "A sale in a few taps, receipts from a receipt printer; cash and card are counted separately." },
-        { title: "Stock", text: "Stock goes down with every sale, and a reorder list shows what to buy next." },
-        { title: "Branches", text: "Several shops in one account: move goods between them, each keeps its own stock." },
-        { title: "Staff", text: "Each seller’s sales and permissions. On Pro, a history of who changed what and when." },
+        { title: "Till", text: "Sell in a few taps. The printer prints the receipt. Cash and card are counted apart." },
+        { title: "Stock", text: "Stock goes down with every sale. A list shows what to buy next." },
+        { title: "Branches", text: "Several shops in one account. Move goods between them." },
+        { title: "Staff", text: "See what each seller sold. On Pro, see who changed what and when." },
         { title: "Reports", text: "Sales, stock and customers by day, week and month." },
-        { title: "Debts and cashback", text: "Customer and supplier debts with statements. On Pro, 2% cashback for regular customers." },
+        { title: "Debts and cashback", text: "Customer and supplier debts. On Pro, 2% cashback for regular customers." },
       ],
-      platforms: "On a computer or phone in the browser, and installable on the phone like an app. Works with barcode scanners and 80 mm receipt printers.",
+      platforms: "Opens in the browser on a computer or phone. You can add it to your phone like an app. Works with barcode scanners and 80 mm receipt printers.",
       shotAlt: "EasySale: the till screen and a receipt",
     },
     ustaxona: {
       eyebrow: "Our own product",
-      about: "A platform for service centers and repair shops of any kind: phones, laptops, cars, washing machines, air conditioners and more.",
-      problem: "Most repair shops in Uzbekistan still run on a notebook and a phone. Orders get lost, nobody remembers who still owes money, and customers call again and again: “Is it ready yet?”",
+      about: "For any repair shop: phones, laptops, cars, washing machines, air conditioners and more.",
+      problem: "Most repair shops in Uzbekistan still use a notebook and a phone. Orders get lost. Nobody remembers who owes money. Customers call again and again: “Is it ready yet?”",
       features: [
-        { title: "Orders with clear steps", text: "Accepted → in progress → ready → handed over. Every change is stored in the order’s history." },
-        { title: "Telegram notifications", text: "The customer shares their phone number with the bot once, then gets a message on every status change." },
-        { title: "Customers and balance", text: "Orders, payments and debt on one page; debtors in a separate list. The balance is computed from records, never typed by hand." },
-        { title: "Work and parts", text: "The total comes from work done and parts used. The catalog has 14 categories, ~930 brands, ~5400 models and ~5100 part types." },
-        { title: "Reports", text: "Orders, money and top parts per day, week or month; overdue orders and debts at a glance." },
-        { title: "Teams and reviews", text: "Masters join by invite link, and the app records who took and handed over each order. Customers rate the service 1–5 in Telegram." },
+        { title: "Orders with clear steps", text: "Accepted → in progress → ready → handed over. Every change is saved." },
+        { title: "Telegram notifications", text: "The customer sends their number to the bot once. Then they get a message on every change." },
+        { title: "Customers and balance", text: "Orders, payments and debt on one page. People who owe money are in their own list. The app does the math, not you." },
+        { title: "Work and parts", text: "The total adds up from work and parts by itself. The catalog has 14 categories, ~930 brands, ~5400 models and ~5100 part types." },
+        { title: "Reports", text: "Orders, money and top parts per day, week or month. Late orders and debts are easy to see." },
+        { title: "Teams and reviews", text: "Masters join with a link. The app saves who took and who handed over each order. Customers rate the service 1 to 5 in Telegram." },
       ],
-      platforms: "On a computer and on a phone (installable like an app). Customers get updates in Telegram. Uzbek and Russian.",
+      platforms: "Works on a computer and a phone. Customers get updates in Telegram. In Uzbek and Russian.",
       stackTitle: "Stack",
       appLabel: "Web app",
       botLabel: "Telegram bot",
@@ -655,7 +655,7 @@ export const en: Dictionary = {
   },
   thanks: {
     metaTitle: "Thank you | Nexura",
-    meanwhile: "While you wait, take a look at our work:",
+    meanwhile: "While you wait, look at our work:",
   },
   mobileBar: { telegram: "Telegram", call: "Call" },
 };

@@ -27,6 +27,7 @@ Decisions from the founder, 2026-10-25. Some differ from CLAUDE.md; they are mar
 - [x] `/goodwell-privacy-policy` restored in its own root layout `(legacy)` (Goodwell app store policy URL), restyled with brand tokens, `noindex`
 - [x] `site.config.ts` (phone, Telegram handle, socials, `telegramLink()`), `content/pricing.ts` (prices as data)
 - [x] `.env.local` (from `brand/logo/.env`), `.env.example`
+- [x] Copy rewrite (2026-12-09): all UZ/RU/EN dictionary text at a 3rd-grade reading level, each section ends with the next step (rule in `CLAUDE.md` §0). SEO titles/H1 keep their keywords. RU still needs a native read.
 
 ## Next: Phase A
 1. **Copy layer:** `content/dictionaries/{uz,ru,en}.ts` with typed keys; all copy lives there (§14). UZ is real copy, RU/EN are placeholders for now.
