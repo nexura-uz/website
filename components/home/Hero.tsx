@@ -41,7 +41,7 @@ export function Hero({ locale }: { locale: Locale }) {
         </div>
 
         <div className="lg:col-span-5">
-          <HeroVisual t={t.sheet} />
+          <HeroVisual t={t.sheet} locale={locale} />
         </div>
       </div>
     </section>

@@ -47,6 +47,29 @@ Decisions from the founder, 2026-10-25. Some differ from CLAUDE.md; they are mar
 
 **Exit test:** phone opens `/?utm_source=instagram&utm_medium=bio` → submits the form → the message is in the Telegram group in < 5 s with the correct UTMs → GA4/Metrica show `generate_lead` → Vercel logs have no name or phone.
 
+## Homepage upgrade (from the competitor review, 2026-12-11)
+We reviewed xspace.uz, dbit.one, data365.uz, uflex.uz and usoft.uz. Our homepage has the clearest copy but the least proof: 5 sections where §8.1 plans 10. The founder wants **one step at a time**.
+
+1. [x] **Real screenshots in the hero:** Excel sheet → real EasySale products screen (`public/work/easysale-stock.jpg`) + real Ustaxona app (`ustaxona/{uz,ru}/phone-orders.jpg`). The EasySale shot comes from a demo auto-parts shop ("Avto Qismlar") in the EasySale **local dev DB**, never real customer data. The till on easysale.uz is an illustration: never show it as the app. Also refreshed `easysale.jpg` and `ustaxona/{uz,ru}/site.jpg` (owners page; the ustaxona.uz homepage is now a directory showing "0 ta ustaxona").
+2. [ ] Real client logos (Midea Kitchen, Goodwell, TechVision) instead of text. Need the logo files.
+3. [ ] EasySale section (§8.1 #6): our own product, 10+ shops, real screenshot, link to easysale.uz.
+4. [ ] Process section in 4 steps with a CTA (§8.1 #7).
+5. [ ] "Tanish holatmi?" problem section (§8.1 #3).
+6. [ ] Case cards named by business type (do'kon, ta'mirxona, internet do'kon).
+7. [ ] Industries strip, only industries we've really built for.
+8. [ ] A CTA at the end of every section.
+9. [ ] Service chips in form step 1.
+10. [ ] Mobile bottom nav: Xizmatlar · Loyihalar · Telegram · Ariza.
+11. [ ] Promises that are true today (price and deadline before work starts; code and data are yours).
+12. [ ] Numbers row: 20+ loyiha · 10+ doʻkon EasySale’da · 5 dasturchi, 3 senior.
+- Needs founder input: results in case titles (real numbers), reviews with a source link (Google/Yandex), founder quote, "one team, whole system" diagram.
+- Don't copy: gradients and glass (uflex), 3D and sound (dbit), emoji and stock photos (data365), late-penalty or contract promises (not registered, §13).
+
+Open from step 1:
+- The Projects and About pages still show the easysale.uz **website** shot (it includes the mock till); `shotAlt` calls it the till screen. Swap in the real till (`es-sale.png` capture) or fix the alt text.
+- Should the EasySale copy name the niche ("avto ehtiyot qismlar doʻkonlari uchun")? Founder to decide.
+- ustaxona.uz/ru owners page shows Uzbek "9-kvartal, Makro yonida": fix in Ustaxona, then re-shoot.
+
 ## Later
 - Phase B: service pages, case pages (Goodwell, EasySale, Midea, Ustaxona, TechVision), pricing page, about, contact, full `/ru`.
 - Phase C: `/en` + Cal.com + WhatsApp + cookie consent, price calculator.

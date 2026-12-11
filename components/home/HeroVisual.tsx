@@ -3,13 +3,13 @@
 import { motion, useReducedMotion } from "motion/react";
 import Image from "next/image";
 import type { Dictionary } from "@/content/dictionaries";
+import type { Locale } from "@/lib/i18n";
 
-// "Excel → system": the spreadsheet a business runs on today, and the panel we replace it with
-// (same placeholder-UI language as the LinkedIn banner). Decorative; sizes scale with the container (cqw).
-const bars = [38, 52, 44, 66, 58, 74, 62, 88];
+// "Excel → system": the spreadsheet a business runs on today, and real screens of our own products
+// (EasySale stock list from a demo shop, Ustaxona app). Decorative; sizes scale with the container (cqw).
 const ease = [0.22, 1, 0.36, 1] as const;
 
-export function HeroVisual({ t }: { t: Dictionary["sheet"] }) {
+export function HeroVisual({ t, locale }: { t: Dictionary["sheet"]; locale: Locale }) {
   const reduce = useReducedMotion();
 
   return (
@@ -21,48 +21,20 @@ export function HeroVisual({ t }: { t: Dictionary["sheet"] }) {
         animate={{ x: 0, y: 0, rotate: -4 }}
         transition={{ delay: 0.25, duration: 1.1, ease }}
         style={{ transformOrigin: "100% 100%" }}
-        className="absolute bottom-0 right-0 flex aspect-[640/420] w-[72%] overflow-hidden rounded-[2.2cqw] bg-white shadow-2xl shadow-black/15 ring-1 ring-black/5"
+        className="absolute bottom-0 right-0 flex aspect-[1600/1017] w-[72%] overflow-hidden rounded-[2.2cqw] bg-white shadow-2xl shadow-black/15 ring-1 ring-black/5"
       >
-        <div className="flex w-[19%] flex-col gap-[2.2cqw] bg-primary px-[2.4cqw] py-[3cqw]">
-          <span className="mb-[1.5cqw] size-[4.6cqw] rounded-[1.2cqw] bg-white" />
-          <span className="h-[2.6cqw] rounded-[0.8cqw] bg-white/90" />
-          {[0, 1, 2, 3, 4].map((i) => (
-            <span key={i} className="h-[2.6cqw] rounded-[0.8cqw] bg-white/25" />
-          ))}
-        </div>
-
-        <div className="flex flex-1 flex-col gap-[2.6cqw] p-[3cqw]">
-          <div className="space-y-[1.2cqw]">
-            <span className="block h-[2.4cqw] w-[48%] rounded-[0.7cqw] bg-black/85" />
-            <span className="block h-[1.6cqw] w-[28%] rounded-[0.6cqw] bg-gray/50" />
-          </div>
-
-          <div className="grid grid-cols-3 gap-[2cqw]">
-            {[0, 1, 2].map((i) => (
-              <div key={i} className="space-y-[1.4cqw] rounded-[1.4cqw] bg-light-gray p-[2cqw]">
-                <span className="block h-[1.4cqw] w-[60%] rounded-[0.5cqw] bg-gray/50" />
-                <span className="block h-[2.6cqw] w-[80%] rounded-[0.6cqw] bg-black/85" />
-                <span className={`block h-[0.8cqw] w-[40%] rounded-full ${i === 0 ? "bg-accent" : "bg-gray/25"}`} />
-              </div>
-            ))}
-          </div>
-
-          <div className="flex flex-1 items-end gap-[1.6cqw] rounded-[1.4cqw] bg-light-gray px-[2.4cqw] pb-[2cqw] pt-[3cqw]">
-            {bars.map((h, i) => (
-              <motion.span
-                key={i}
-                initial={reduce ? false : { scaleY: 0 }}
-                animate={{ scaleY: 1 }}
-                transition={{ delay: 0.9 + i * 0.06, duration: 0.6, ease }}
-                style={{ height: `${h}%`, transformOrigin: "bottom" }}
-                className={`flex-1 rounded-t-[0.6cqw] ${i === bars.length - 1 ? "bg-accent" : "bg-primary"}`}
-              />
-            ))}
-          </div>
-        </div>
+        <Image
+          src="/work/easysale-stock.jpg"
+          alt=""
+          width={1600}
+          height={1017}
+          priority
+          sizes="(min-width: 1024px) 30vw, 72vw"
+          className="h-full w-full object-cover object-left-top"
+        />
       </motion.div>
 
-      {/* Mobile apps: generic app mockup in the same placeholder style as the panel. */}
+      {/* Real Ustaxona app screen; it ships in uz and ru only, so English visitors see the Uzbek UI. */}
       <motion.div
         initial={reduce ? false : { y: "10%", rotate: 0 }}
         animate={{ y: 0, rotate: 3 }}
@@ -70,11 +42,11 @@ export function HeroVisual({ t }: { t: Dictionary["sheet"] }) {
         className="absolute bottom-0 left-0 z-10 w-[21%] rounded-[3.4cqw] bg-black p-[0.55cqw] shadow-2xl shadow-black/25"
       >
         <Image
-          src="/work/mobile-app.svg"
+          src={`/work/ustaxona/${locale === "ru" ? "ru" : "uz"}/phone-orders.jpg`}
           alt=""
-          width={440}
-          height={956}
-          unoptimized
+          width={1170}
+          height={2532}
+          sizes="(min-width: 1024px) 9vw, 21vw"
           className="h-auto w-full rounded-[2.9cqw]"
         />
       </motion.div>
