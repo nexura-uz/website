@@ -1,7 +1,7 @@
 // Contacts and handles in one place (CLAUDE.md §14). TBD values are placeholders.
 export const site = {
   name: "Nexura",
-  url: "https://www.nexura.uz",
+  url: "https://nexura.uz",
   phone: "+998 93 975 68 83",
   phoneHref: "tel:+998939756883",
   // Telegram account for t.me links. Placeholder until the Nexura work account exists.
