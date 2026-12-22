@@ -13,6 +13,7 @@ export const routes = {
   about: { uz: "biz-haqimizda", ru: "o-nas", en: "about" },
   contact: { uz: "aloqa", ru: "kontakty", en: "contact" },
   privacy: { uz: "maxfiylik", ru: "konfidencialnost", en: "privacy" },
+  start: { uz: "boshlash", ru: null, en: null },
   thanks: { uz: "rahmat", ru: "spasibo", en: "thank-you" },
 } satisfies Record<string, Record<Locale, string | null>>;
 
@@ -31,6 +32,7 @@ export const shipped: RouteKey[] = [
   "pricing",
   "contact",
   "privacy",
+  "start",
   "thanks",
 ];
 

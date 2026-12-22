@@ -79,6 +79,16 @@ export const en: Dictionary = {
     sub: "First we agree on price and time. Then we build in steps. After launch, we keep helping. Pick what you need to learn more.",
     more: "Learn more",
   },
+  steps: {
+    eyebrow: "How to start",
+    title: "3 steps, and that’s all you need",
+    items: [
+      { title: "Write to us", text: "Say what you need in your own words. One line is enough." },
+      { title: "Get the price", text: "We reply in 15 minutes between 09:00 and 20:00. You know the price and the time before we start." },
+      { title: "We start work", text: "We build it step by step, and you see each part." },
+    ],
+    cta: "Write on Telegram",
+  },
   contact: {
     metaTitle: "Contact | Nexura",
     metaDescription: "Answer four simple questions. We reply within one business day with a price range and a timeline.",

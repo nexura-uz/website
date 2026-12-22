@@ -77,6 +77,16 @@ export const uz = {
     sub: "Avval narx va muddatni aytamiz. Keyin qadamma-qadam qilamiz. Ishga tushgandan keyin ham yordam beramiz. Keraklisini tanlang va oching.",
     more: "Batafsil",
   },
+  steps: {
+    eyebrow: "Qanday boshlanadi",
+    title: "3 qadam, boshqa hech narsa kerak emas",
+    items: [
+      { title: "Yozing", text: "Nima kerakligini oddiy soʻz bilan ayting. Bir gap ham yetadi." },
+      { title: "Narxni biling", text: "09:00–20:00 da 15 daqiqada javob beramiz. Narx va muddatni ish boshlanishidan oldin aytamiz." },
+      { title: "Ishni boshlaymiz", text: "Qadamma-qadam qilamiz. Har qadamni sizga koʻrsatamiz." },
+    ],
+    cta: "Telegram’da yozish",
+  },
   contact: {
     metaTitle: "Loyihani muhokama qilish | Nexura",
     metaDescription: "4 ta oddiy savolga javob bering. 09:00–20:00 da 15 daqiqa ichida sizga yozamiz.",
@@ -688,6 +698,53 @@ export const uz = {
       shotAlt: "Ustaxona: ustaxona egalari uchun sayt va telefondagi ilovada buyurtmalar roʻyxati",
     },
   },
+  // Instagram link-in-bio page (/uz/boshlash). Uzbek only, like the social content.
+  start: {
+    metaTitle: "Sizga nima kerak? | Nexura",
+    metaDescription: "Bittasini tanlang, keyingi qadamni koʻrsatamiz: texnologiya haqida videolar, sayt yoki bot, yoki 3 savolda maslahat.",
+    title: "Salom! Sizga nima kerak?",
+    sub: "Bittasini tanlang. Keyingi qadamni koʻrsatamiz.",
+    learn: {
+      title: "Texnologiyani tushunmoqchiman",
+      text: "Instagram’da qisqa videolar chiqaramiz. Hammasi oddiy tilda.",
+      videoTitle: "Telegramga kim pul toʻlaydi?",
+      watch: "Videoni koʻrish",
+      question: "Savolingiz bormi? Telegram’da yozing. Yaxshi savoldan yangi video qilamiz.",
+      ask: "Savol yozish",
+      askText: "Salom! Texnologiya haqida savolim bor: ",
+    },
+    order: {
+      title: "Menga sayt yoki bot kerak",
+      telegramText: "Salom! Menga kerak: ",
+      form: "yoki 4 ta savolga javob bering",
+    },
+    unsure: {
+      title: "Nima kerakligini bilmayman",
+      text: "3 ta oson savolga javob bering. Sizga nima mos kelishini aytamiz.",
+      progress: "{n}-savol, jami 3 ta",
+      back: "Orqaga",
+      restart: "Boshidan boshlash",
+      questions: {
+        who: { title: "Nima ish qilasiz?", options: { shop: "Doʻkonim bor", service: "Xizmat koʻrsataman", production: "Ishlab chiqaraman", other: "Boshqa ish" } },
+        need: {
+          title: "Nimani osonlashtirmoqchisiz?",
+          options: {
+            telegramBot: "Buyurtma va savollarga javob berish",
+            website: "Yangi mijoz topish",
+            ecommerce: "Internetda sotish",
+            businessSystem: "Ombor, savdo va hisobot",
+            apps: "Xodim yoki mijozlarga oʻz ilovam",
+          },
+        },
+        now: { title: "Hozir nimadan foydalanasiz?", options: { paper: "Daftar", excel: "Excel", telegram: "Telegram guruh", software: "Boshqa dastur", nothing: "Hech narsa" } },
+      },
+      result: "Sizga mos keladi:",
+      next: "Telegram’da yozing. Javoblaringiz xabarda tayyor turadi, faqat yuborasiz. Aniq narx va muddatni aytamiz.",
+      send: "Telegram’da yuborish",
+      more: "Batafsil oʻqish",
+      message: "Salom! {who}. Osonlashtirmoqchiman: {need}. Hozir: {now}. Menga shu mos keladimi: {service}?",
+    },
+  },
   thanks: {
     metaTitle: "Rahmat! | Nexura",
     meanwhile: "Kutayotganda ishlarimizni koʻring:",
@@ -695,5 +752,5 @@ export const uz = {
   mobileBar: { telegram: "Telegram", call: "Qoʻngʻiroq" },
 };
 
-// No pricing page in English (CLAUDE.md §1), so that section is optional.
-export type Dictionary = Omit<typeof uz, "pricing"> & { pricing?: (typeof uz)["pricing"] };
+// No pricing page in English (CLAUDE.md §1) and the start page is Uzbek only, so those sections are optional.
+export type Dictionary = Omit<typeof uz, "pricing" | "start"> & Partial<Pick<typeof uz, "pricing" | "start">>;

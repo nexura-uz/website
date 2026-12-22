@@ -35,6 +35,8 @@ function content(locale: Locale, key: RouteKey | undefined) {
       return { eyebrow: t.nav.contact, title: t.contact.title };
     case "privacy":
       return { eyebrow: "nexura.uz", title: t.privacy.title };
+    case "start":
+      return { eyebrow: "nexura.uz", title: t.start!.title };
     case "home":
       return { eyebrow: "nexura.uz", title: t.hero.title };
     default:

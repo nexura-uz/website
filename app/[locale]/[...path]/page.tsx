@@ -6,6 +6,7 @@ import { PrivacyPage } from "@/components/legal/PrivacyPage";
 import { PricingPage } from "@/components/pricing/PricingPage";
 import { ProjectsPage } from "@/components/projects/ProjectsPage";
 import { ServicePage, servicePrice } from "@/components/services/ServicePage";
+import { StartPage } from "@/components/start/StartPage";
 import { ThanksPage } from "@/components/contact/ThanksPage";
 import { serviceKeys } from "@/content/pricing";
 import { getDictionary } from "@/content/dictionaries";
@@ -62,6 +63,13 @@ const pages: Partial<Record<RouteKey, Page>> = {
     meta: (locale) => {
       const p = getDictionary(locale).pricing!;
       return { title: p.metaTitle, description: p.metaDescription };
+    },
+  },
+  start: {
+    render: (locale) => <StartPage locale={locale} />,
+    meta: (locale) => {
+      const s = getDictionary(locale).start!;
+      return { title: s.metaTitle, description: s.metaDescription };
     },
   },
   thanks: {

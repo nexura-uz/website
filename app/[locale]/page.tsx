@@ -3,6 +3,7 @@ import { Clients } from "@/components/home/Clients";
 import { Faq } from "@/components/home/Faq";
 import { Hero } from "@/components/home/Hero";
 import { Services } from "@/components/home/Services";
+import { Steps } from "@/components/home/Steps";
 import { CtaBand } from "@/components/ui/CtaBand";
 import { href } from "@/lib/routes";
 import { telegramLink } from "@/site.config";
@@ -44,6 +45,7 @@ export default async function Home({ params }: PageProps<"/[locale]">) {
       <Hero locale={locale} />
       <Clients locale={locale} />
       <Services locale={locale} />
+      <Steps locale={locale} />
       <Faq locale={locale} />
       <CtaBand
         title={t.about.ctaTitle}
