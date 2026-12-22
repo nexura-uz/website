@@ -677,7 +677,7 @@ export const uz = {
         { title: "Nasiya va keshbek", text: "Mijoz va yetkazib beruvchi qarzlari. Pro’da doimiy mijozga 2% keshbek." },
       ],
       platforms: "Kompyuter va telefonda brauzerda ochiladi. Telefonga ilova qilib qoʻysa ham boʻladi. Shtrix-kod skaneri va 80 mm chek printeri bilan ishlaydi.",
-      shotAlt: "EasySale: kassa ekrani va chek",
+      shotAlt: "EasySale sayti: kompyuter va telefonda savdo hisoboti",
     },
     ustaxona: {
       eyebrow: "Oʻz mahsulotimiz",

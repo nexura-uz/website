@@ -66,7 +66,7 @@ We reviewed xspace.uz, dbit.one, data365.uz, uflex.uz and usoft.uz. Our homepage
 - Don't copy: gradients and glass (uflex), 3D and sound (dbit), emoji and stock photos (data365), late-penalty or contract promises (not registered, §13).
 
 Open from step 1:
-- The Projects and About pages still show the easysale.uz **website** shot (it includes the mock till); `shotAlt` calls it the till screen. Swap in the real till (`es-sale.png` capture) or fix the alt text.
+- [x] Projects and About: `easysale.jpg` re-shot 2026-12-22 from the new easysale.uz (real dashboard, no mock till), alt text fixed. Cropped to the hero (3200×1696) so the client logos below it stay out.
 - Should the EasySale copy name the niche ("avto ehtiyot qismlar doʻkonlari uchun")? Founder to decide.
 - ustaxona.uz/ru owners page shows Uzbek "9-kvartal, Makro yonida": fix in Ustaxona, then re-shoot.
 

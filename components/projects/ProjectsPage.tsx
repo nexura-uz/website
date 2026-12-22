@@ -143,7 +143,7 @@ export function ProjectsPage({ locale }: { locale: Locale }) {
         item={cases.easysale}
         copy={p.easysale}
         links={[{ label: domain(cases.easysale.url), href: cases.easysale.url }]}
-        desk={{ src: "/work/easysale.jpg", width: 3200, height: 2000, bar: "easysale.uz" }}
+        desk={{ src: "/work/easysale.jpg", width: 3200, height: 1696, bar: "easysale.uz" }}
       />
 
       <ProductShowcase

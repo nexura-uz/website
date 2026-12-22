@@ -102,7 +102,7 @@ export function AboutPage({ locale }: { locale: Locale }) {
                 src="/work/easysale.jpg"
                 alt={`EasySale: ${a.productText}`}
                 width={3200}
-                height={2000}
+                height={1696}
                 sizes="(min-width: 1200px) 640px, (min-width: 1024px) 55vw, 100vw"
                 className="h-auto w-full"
               />

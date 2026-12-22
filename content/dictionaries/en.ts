@@ -642,7 +642,7 @@ export const en: Dictionary = {
         { title: "Debts and cashback", text: "Customer and supplier debts. On Pro, 2% cashback for regular customers." },
       ],
       platforms: "Opens in the browser on a computer or phone. You can add it to your phone like an app. Works with barcode scanners and 80 mm receipt printers.",
-      shotAlt: "EasySale: the till screen and a receipt",
+      shotAlt: "EasySale website: the sales dashboard on a computer and a phone",
     },
     ustaxona: {
       eyebrow: "Our own product",
