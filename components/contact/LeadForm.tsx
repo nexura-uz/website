@@ -166,7 +166,7 @@ export function LeadForm({ locale, t, services, telegramHref, preset }: Props) {
         <button
           type="submit"
           disabled={pending}
-          className="group mt-8 inline-flex h-12 w-full items-center justify-center gap-2 rounded-full bg-primary px-8 text-base font-medium text-white transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 disabled:opacity-60 sm:w-auto"
+          className="group mt-8 inline-flex h-12 w-full items-center justify-center gap-2 btn-paper bg-primary px-8 text-base font-medium text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-60 sm:w-auto"
         >
           {pending ? t.sending : t.submit}
           {!pending && <ArrowRight aria-hidden className="size-[18px] transition-transform group-hover:translate-x-0.5" />}

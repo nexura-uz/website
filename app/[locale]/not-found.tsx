@@ -19,7 +19,7 @@ export default async function NotFound() {
         <p className="mt-6 max-w-xl text-pretty text-lg leading-relaxed text-gray md:text-xl">{t.text}</p>
         <Link
           href={`/${current}`}
-          className="group mt-10 inline-flex h-12 items-center gap-2 rounded-full bg-primary px-7 text-base font-medium text-white transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+          className="group mt-10 inline-flex h-12 items-center gap-2 btn-paper bg-primary px-7 text-base font-medium text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
         >
           {t.cta}
           <ArrowRight aria-hidden className="size-[18px] transition-transform group-hover:translate-x-0.5" />

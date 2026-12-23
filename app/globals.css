@@ -9,12 +9,30 @@
   --color-light-gray: oklch(97.33% 0.004 157.18);  /* #F4F7F5 surface */
 }
 
+/* Pale green paper from the Instagram covers, mixed from primary and accent so it follows the palette. */
 @theme inline {
+  --color-paper: color-mix(in oklab, color-mix(in oklab, var(--color-primary) 35%, var(--color-accent)) 38%, white);
   --font-sans: var(--font-geologica);
 }
 
 body {
   @apply bg-white text-black antialiased;
+}
+
+/* Instagram paper look: fibre texture over any bg-* color, and the mint printed-dot circle. */
+@utility paper {
+  background-image: url("/paper.webp");
+  background-size: 420px;
+  background-blend-mode: multiply;
+}
+@utility halftone {
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--color-accent) 0 38%, transparent 42%) 0 0 / 12px 12px;
+}
+
+/* Button cut from paper: lifts on hover, goes down on press. Set the color with bg-*. */
+@utility btn-paper {
+  @apply paper rounded-md shadow-md shadow-black/30 transition hover:shadow-lg active:shadow-sm motion-safe:hover:-translate-y-px motion-safe:active:translate-y-px;
 }
 
 /* Multi-step form: replays each time a hidden step becomes visible. */

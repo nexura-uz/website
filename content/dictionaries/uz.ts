@@ -49,7 +49,7 @@ export const uz = {
     },
   },
   hero: {
-    title: "Biznesingizni avtomatlashtiramiz",
+    title: "Biznesingizni\navtomatlashtiramiz",
     sub: "Daftar, Excel va Telegram guruh oʻrniga bitta qulay tizim. Kichik botdan katta tizimgacha qilamiz. Yozing, 15 daqiqada javob beramiz.",
     primary: "Narx va muddatni bilish",
     telegram: "yoki Telegram’da yozing",
@@ -695,19 +695,19 @@ export const uz = {
       stackTitle: "Texnologiyalar",
       appLabel: "Ilova",
       botLabel: "Telegram bot",
-      shotAlt: "Ustaxona: ustaxona egalari uchun sayt va telefondagi ilovada buyurtmalar roʻyxati",
+      shotAlt: "Ustaxona: ustaxona egalari uchun sayt, telefonda esa buyurtma va mijozga boradigan xabar",
     },
   },
   // Instagram link-in-bio page (/uz/boshlash). Uzbek only, like the social content.
   start: {
     metaTitle: "Sizga nima kerak? | Nexura",
     metaDescription: "Bittasini tanlang, keyingi qadamni koʻrsatamiz: texnologiya haqida videolar, sayt yoki bot, yoki 3 savolda maslahat.",
-    title: "Salom! Sizga nima kerak?",
+    title: "Salom!\nSizga nima kerak?",
     sub: "Bittasini tanlang. Keyingi qadamni koʻrsatamiz.",
     learn: {
       title: "Texnologiyani tushunmoqchiman",
       text: "Instagram’da qisqa videolar chiqaramiz. Hammasi oddiy tilda.",
-      videoTitle: "Telegramga kim pul toʻlaydi?",
+      videoTitle: "650 soʻmni kim oldi?",
       watch: "Videoni koʻrish",
       question: "Savolingiz bormi? Telegram’da yozing. Yaxshi savoldan yangi video qilamiz.",
       ask: "Savol yozish",

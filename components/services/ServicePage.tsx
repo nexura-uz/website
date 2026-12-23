@@ -48,7 +48,7 @@ export function ServicePage({ locale, service }: { locale: Locale; service: Serv
             <div className="mt-10 flex flex-col items-start gap-5 sm:flex-row sm:items-center sm:gap-8">
               <Link
                 href={contact}
-                className="group inline-flex h-12 items-center gap-2 rounded-full bg-primary px-7 text-base font-medium text-white transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+                className="group inline-flex h-12 items-center gap-2 btn-paper bg-primary px-7 text-base font-medium text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
               >
                 {t.hero.primary}
                 <ArrowRight aria-hidden className="size-[18px] transition-transform group-hover:translate-x-0.5" />

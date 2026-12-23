@@ -10,7 +10,7 @@ import { telegramLink } from "@/site.config";
 const goodwellParts = ["goodwell", "goodwellApp"] as const;
 const webShops = [
   { key: "midea", src: "/work/midea.jpg", height: 1440 },
-  { key: "techvision", src: "/work/techvision.jpg", height: 1240 },
+  { key: "techvision", src: "/work/techvision.jpg", height: 1440 },
 ] as const;
 
 const domain = (url: string) => url.replace(/^https:\/\//, "");
@@ -155,7 +155,7 @@ export function ProjectsPage({ locale }: { locale: Locale }) {
           { label: p.ustaxona.botLabel, href: "https://t.me/ustaxonauz_bot" },
         ]}
         desk={{ src: `${ustaxonaShots}/site.jpg`, width: 2880, height: 1800, bar: "ustaxona.uz" }}
-        phone={{ src: `${ustaxonaShots}/phone-orders.jpg`, width: 1170, height: 2532 }}
+        phone={{ src: `${ustaxonaShots}/phone.jpg`, width: 1170, height: 2532 }}
         stack={["Python", "FastAPI", "PostgreSQL", "aiogram 3", "React", "TypeScript", "TanStack", "Next.js"]}
       />
 

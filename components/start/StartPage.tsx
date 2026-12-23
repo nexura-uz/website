@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { StepList } from "@/components/home/StepList";
 import { TelegramButton } from "@/components/ui/TelegramButton";
+import { TornSheet, TornTitle } from "@/components/ui/Torn";
 import { getDictionary } from "@/content/dictionaries";
 import { fromPrice, serviceKeys, type ServiceKey } from "@/content/pricing";
 import type { Locale } from "@/lib/i18n";
@@ -11,7 +12,7 @@ import { telegramLink } from "@/site.config";
 import { Quiz } from "./Quiz";
 
 // Newest reel: change the link, public/start/ image and start.learn.videoTitle together.
-const video = { href: "https://www.instagram.com/p/DhPu66eBd1L/", image: "/start/telegram.jpg" };
+const video = { href: "https://www.instagram.com/p/DhSRNwMsBp0/", image: "/start/qr.jpg" };
 
 // Native <details name>: one open at a time, works without JS.
 function Choice({ icon: Icon, title, cta, children }: { icon: LucideIcon; title: string; cta: string; children: React.ReactNode }) {
@@ -37,10 +38,12 @@ export function StartPage({ locale }: { locale: Locale }) {
   ) as Record<ServiceKey, { title: string; line: string; price: string | null; href: string }>;
 
   return (
-    <main className="flex-1 bg-light-gray px-5 pb-20 pt-10 md:px-8 md:pb-32 md:pt-20">
+    <main className="relative isolate flex-1 overflow-x-clip px-5 pb-20 pt-10 md:px-8 md:pb-32 md:pt-20">
+      <TornSheet seed={11} color="bg-paper" sides="b" points={110} className="inset-x-0 -top-17 bottom-0 md:-top-20" />
+      <div aria-hidden className="halftone absolute -right-24 -top-24 -z-10 size-56 md:-top-10 md:right-[8%] md:size-96" />
       <div className="mx-auto max-w-3xl">
-        <h1 className="text-balance text-4xl font-semibold leading-[1.05] tracking-[-0.035em] text-black md:text-6xl">{s.title}</h1>
-        <p className="mt-4 text-lg text-gray md:text-xl">{s.sub}</p>
+        <TornTitle title={s.title} className="text-[8vw] sm:text-5xl md:text-6xl" />
+        <p className="mt-6 text-lg text-black/75 md:text-xl">{s.sub}</p>
 
         <div className="mt-8 grid gap-4 md:mt-12">
           <Choice icon={BookOpen} title={s.learn.title} cta="start_learn">

@@ -50,7 +50,7 @@ Decisions from the founder, 2026-10-25. Some differ from CLAUDE.md; they are mar
 ## Homepage upgrade (from the competitor review, 2026-12-11)
 We reviewed xspace.uz, dbit.one, data365.uz, uflex.uz and usoft.uz. Our homepage has the clearest copy but the least proof: 5 sections where §8.1 plans 10. The founder wants **one step at a time**.
 
-1. [x] **Real screenshots in the hero:** Excel sheet → real EasySale products screen (`public/work/easysale-stock.jpg`) + real Ustaxona app (`ustaxona/{uz,ru}/phone-orders.jpg`). The EasySale shot comes from a demo auto-parts shop ("Avto Qismlar") in the EasySale **local dev DB**, never real customer data. The till on easysale.uz is an illustration: never show it as the app. Also refreshed `easysale.jpg` and `ustaxona/{uz,ru}/site.jpg` (owners page; the ustaxona.uz homepage is now a directory showing "0 ta ustaxona").
+1. [x] **Real screenshots in the hero:** Excel sheet → EasySale dashboard on computer and phone (`public/work/easysale-dashboard.jpg`, `easysale-phone.jpg`; demo shop, taken 2026-12-23 from the public images on easysale.uz, `/app/dash.webp` and `/app/dash-p.webp`). Never use real customer data. Also re-shot 2026-12-23: `ustaxona/{uz,ru}/site.jpg` (owners page: `/ustaxona-egalari`, `/ru/vladeltsam`) and `phone.jpg` (the order demo on the same page), and `techvision.jpg` (laptop catalog, because the homepage headline names the founder's home town).
 2. [ ] Real client logos (Midea Kitchen, Goodwell, TechVision) instead of text. Need the logo files.
 3. [ ] EasySale section (§8.1 #6): our own product, 10+ shops, real screenshot, link to easysale.uz.
 4. [x] Process section with a CTA (§8.1 #7): 3 steps, founder approved 2026-12-22 (`components/home/Steps.tsx`).

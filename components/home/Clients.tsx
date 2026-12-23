@@ -8,7 +8,7 @@ export function Clients({ locale }: { locale: Locale }) {
   const t = getDictionary(locale).clients;
 
   return (
-    <section className="border-y border-gray/15 px-5 md:px-8">
+    <section className="border-b border-gray/15 px-5 md:px-8">
       <div className="mx-auto flex max-w-[1440px] flex-col gap-5 py-8 md:flex-row md:items-center md:gap-12">
         <p className="shrink-0 text-sm text-gray">{t.label}</p>
         <ul className="flex flex-wrap items-center gap-x-10 gap-y-3">

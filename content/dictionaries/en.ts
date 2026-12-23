@@ -51,7 +51,7 @@ export const en: Dictionary = {
     },
   },
   hero: {
-    title: "Custom software that runs real businesses",
+    title: "Custom software that\nruns real businesses",
     sub: "An experienced team from Uzbekistan. We build anything from a small Telegram bot to a big system for a store chain. Book a call to get a price and a timeline.",
     primary: "Book a 20-min call",
     telegram: "or message us on Telegram",
@@ -660,7 +660,7 @@ export const en: Dictionary = {
       stackTitle: "Stack",
       appLabel: "Web app",
       botLabel: "Telegram bot",
-      shotAlt: "Ustaxona: the website for workshop owners and the app's orders list on a phone",
+      shotAlt: "Ustaxona: the website for workshop owners and, on a phone, an order with the message the customer gets",
     },
   },
   thanks: {

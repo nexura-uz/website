@@ -68,7 +68,7 @@ Client logos (Midea Kitchen, Goodwell, TechVision): **founder confirmed they can
 - **Goodwell:** say only "Goodwell, a retail chain, is our client. We built and support several custom projects for them; ask them about us." Never say or show what the system does (warehouse/ERP integration, QR, cashback, roles, credit terms), numbers, screenshots or price.
 - **EasySale, never claim:** shifts, salaries, a combined report across stores, native mobile app, API, Excel import, fiscal receipts, Click/Payme. It runs in the browser (installable on the phone), with barcode scanner and 80 mm receipt printer.
 - **Ustaxona:** no Telegram Mini App (removed 2026-11-07); customers get Telegram messages. Catalog: 14 categories, ~930 brands, ~5400 models, ~5100 part types. Team up to 3 people.
-- Product sources: `../../paid_projects/easysale/CLAUDE.md`, `../../paid_projects/ustaxona-uz/CLAUDE.md`, `../nexura-smm/CLAUDE.md` §3, §8, §9.
+- Product sources: `../../easysale/CLAUDE.md`, `../../ustaxona-uz/CLAUDE.md`, `../nexura-smm/CLAUDE.md` §3, §8, §9.
 
 ### Pricing (draft; final numbers come from the planning project after a competitor price check)
 Local (UZ/RU pages show "…dan boshlab" / "от …"):
@@ -146,9 +146,10 @@ Copy `colors.css` from the planning project into the app's global CSS (Tailwind 
 **Proportions (roughly 70 / 20 / 10):** ~70% white and light-gray, ~20% primary green (header logo, buttons, 1–2 dark sections per page), **≤10% mint**. Mint is seasoning: if a screen looks "mint", there's too much.
 
 **Components:**
-- Primary button: `bg-primary text-white`, hover slightly darker (`bg-primary/90`), focus `ring-2 ring-primary ring-offset-2`
+- Every button uses `btn-paper` (`app/globals.css`): cut paper with small corners, lifts on hover, goes down on press. Never a torn edge: torn means headline or current page.
+- Primary button: `btn-paper bg-primary text-white`, focus `ring-2 ring-primary ring-offset-2`
 - Button on a dark green section: `bg-accent text-black`
-- Secondary button: `border border-primary text-primary bg-transparent`
+- Secondary button: `btn-paper border border-primary bg-white text-primary`
 - Links: `text-primary underline-offset-4 hover:underline`
 - Dark section: `bg-primary text-white`; muted text there is `text-white/70`; highlights `text-accent`
 - Telegram sticky mobile bar: `bg-primary text-white`
@@ -203,6 +204,12 @@ schema.org: `"logo": "https://www.nexura.uz/logo-512.png"`.
 
 ### Concept
 **"Senior engineers who build real systems."** The visual proof should be **real product UI**: EasySale screens, the Goodwell dashboard (blurred where needed), real Telegram bot conversations. Real work over illustrations. Mostly white and light-gray with deep green as the brand color and mint only as a small accent (§5.1). Lots of whitespace, confident type, precise details (monospace for numbers and metrics, thin rules, careful grid), a subtle rounded-tile motif that echoes the logo icon. Calm and expensive, not flashy.
+
+### Paper look (from Instagram, 2026-12-23)
+The Instagram paper-collage theme, used only in the navbar and its menus, the hero, `/uz/boshlash`, the green CTA band and the step numbers. A mint tag marks the current page in the menu. Text-heavy sections stay white and calm.
+- Pieces: `components/ui/Torn.tsx` (`TornSheet`, `TornTitle`), utilities `paper` and `halftone` and the `paper` color in `app/globals.css`, texture `public/paper.webp`.
+- A `\n` in `hero.title` or `start.title` starts a new paper strip.
+- Not taken from Instagram: the red and yellow strips. The five brand colors still hold.
 
 ### Typography
 - **Must support Latin (with Uzbek oʻ/gʻ), Cyrillic and English.** Check every font for Cyrillic before picking it.

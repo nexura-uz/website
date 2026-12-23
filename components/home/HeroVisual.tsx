@@ -3,17 +3,17 @@
 import { motion, useReducedMotion } from "motion/react";
 import Image from "next/image";
 import type { Dictionary } from "@/content/dictionaries";
-import type { Locale } from "@/lib/i18n";
 
 // "Excel → system": the spreadsheet a business runs on today, and real screens of our own products
-// (EasySale stock list from a demo shop, Ustaxona app). Decorative; sizes scale with the container (cqw).
+// (EasySale dashboard on a computer and a phone, demo shop, from easysale.uz). Decorative; sizes scale with the container (cqw).
 const ease = [0.22, 1, 0.36, 1] as const;
 
-export function HeroVisual({ t, locale }: { t: Dictionary["sheet"]; locale: Locale }) {
+export function HeroVisual({ t }: { t: Dictionary["sheet"] }) {
   const reduce = useReducedMotion();
 
   return (
     <div aria-hidden className="@container relative aspect-[5/4] w-full select-none pb-[6%]">
+      <div className="halftone absolute -right-[8%] -top-[12%] aspect-square w-[78%]" />
       <Sheet t={t} />
 
       <motion.div
@@ -21,31 +21,30 @@ export function HeroVisual({ t, locale }: { t: Dictionary["sheet"]; locale: Loca
         animate={{ x: 0, y: 0, rotate: -4 }}
         transition={{ delay: 0.25, duration: 1.1, ease }}
         style={{ transformOrigin: "100% 100%" }}
-        className="absolute bottom-0 right-0 flex aspect-[1600/1017] w-[72%] overflow-hidden rounded-[2.2cqw] bg-white shadow-2xl shadow-black/15 ring-1 ring-black/5"
+        className="absolute bottom-0 right-0 flex aspect-[1600/1000] w-[72%] overflow-hidden rounded-[2.2cqw] border-[1cqw] border-white bg-white shadow-xl shadow-black/30"
       >
         <Image
-          src="/work/easysale-stock.jpg"
+          src="/work/easysale-dashboard.jpg"
           alt=""
-          width={1600}
-          height={1017}
+          width={1920}
+          height={1200}
           priority
           sizes="(min-width: 1024px) 30vw, 72vw"
           className="h-full w-full object-cover object-left-top"
         />
       </motion.div>
 
-      {/* Real Ustaxona app screen; it ships in uz and ru only, so English visitors see the Uzbek UI. */}
       <motion.div
         initial={reduce ? false : { y: "10%", rotate: 0 }}
         animate={{ y: 0, rotate: 3 }}
         transition={{ delay: 0.5, duration: 1.1, ease }}
-        className="absolute bottom-0 left-0 z-10 w-[21%] rounded-[3.4cqw] bg-black p-[0.55cqw] shadow-2xl shadow-black/25"
+        className="absolute bottom-0 left-0 z-10 w-[21%] rounded-[3.4cqw] bg-black p-[0.55cqw] shadow-xl shadow-black/35 ring-[1cqw] ring-white"
       >
         <Image
-          src={`/work/ustaxona/${locale === "ru" ? "ru" : "uz"}/phone-orders.jpg`}
+          src="/work/easysale-phone.jpg"
           alt=""
-          width={1170}
-          height={2532}
+          width={780}
+          height={1688}
           sizes="(min-width: 1024px) 9vw, 21vw"
           className="h-auto w-full rounded-[2.9cqw]"
         />
